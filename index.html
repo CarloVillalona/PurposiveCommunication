@@ -561,6 +561,18 @@ footer p{margin:0;max-width:52em}
 .tjump{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:14px}
 .hero.banner h1.ttl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
+/* Learner Profile */
+.lpcta{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between;background:#fbf3e4;border:1px solid #ecd9b4;border-left:5px solid #b8860b;border-radius:12px;padding:18px 22px;margin:0 0 22px}
+.lpcta>div{display:flex;flex-direction:column;gap:4px}.lpcta>div>b{font-size:1.1rem;color:#5c0f1c}.lpcta span{font-size:.95rem;color:#4a3a3c}
+.lpgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;margin:6px 0 10px}
+.lpbox{background:#fff;border:1px solid #e9dcdc;border-top:4px solid #7a1315;border-radius:10px;padding:14px 16px}
+.lpbox h4{margin:0 0 6px;font-size:1rem;color:#5c0f1c}.lpbox p{margin:0 0 8px;font-size:.95rem}.lpbox span{font-family:"Public Sans",system-ui,sans-serif;font-size:.8rem;color:#8a6d1d;font-weight:600}
+.lprub{overflow-x:auto}.lprub table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #e9dcdc;border-radius:10px;overflow:hidden;font-size:.95rem}
+.lprub th{background:#5c0f1c;color:#fff;text-align:left;padding:10px 14px;font-family:"Public Sans",system-ui,sans-serif;font-size:.85rem}
+.lprub td{padding:10px 14px;border-top:1px solid #efe4e4;vertical-align:top}.lprub td:last-child,.lprub th:last-child{text-align:center;width:70px;font-weight:700;color:#5c0f1c}
+.lprub td:first-child{font-weight:600;width:24%}.lprub tr.tot td{background:#fbf3e4;font-weight:700}
+.lprub th:last-child{color:#fff}
+
 /* GEC 4000 banner: the title sits on a cream plate over the open area on the left, so it reads clearly */
 .hero.banner .stage::after{background:none!important}
 .overlay{inset:auto;left:3.2%;top:50%;width:auto;max-width:44%;transform:translateY(-50%);align-items:flex-start;text-align:left;
@@ -584,6 +596,7 @@ footer p{margin:0;max-width:52em}
       <li><a href="#about">About</a></li>
       <li><a href="#professor">Professor</a></li>
       <li><a href="#start">Start here</a></li>
+      <li><a href="#profile">Learner Profile</a></li>
       <li><a href="#roadmap">Roadmap</a></li>
       <li><a href="#modules">Modules</a></li>
       <li><a href="#grading">Grading</a></li>
@@ -776,12 +789,61 @@ footer p{margin:0;max-width:52em}
       <p>See your own scores, your professor's feedback, your running term grade and your projected semester grade. You need your student number and your private access code.</p>
       <span class="go">Check my scores</span>
     </a>
+    <a class="doc" href="#profile">
+      <h3>Learner Profile</h3>
+      <p>Introduce yourself on your own page of the class book in Canva. Due Friday, 8 January 2027.</p>
+      <span class="go">See the instructions</span>
+    </a>
     <a class="doc" href="#consultation">
       <h3>Questions?</h3>
       <p>Message your professor on MS Teams, or come by during on-campus consultation hours.</p>
       <span class="go">See consultation hours</span>
     </a>
   </div>
+</div></section>
+
+<!-- ============ LEARNER PROFILE ============ -->
+<section id="profile"><div class="wrap">
+  <div class="head">
+    <h2>Learner Profile</h2>
+    <p>Your first piece of communication in this course is about you. Introduce yourself to the class on your own page of the GEC 4000 class book in Canva, so your professor and classmates know who you are, where you are headed and how you like to communicate.</p>
+  </div>
+  <div class="lpcta">
+    <div><b>Section 6407 class book</b><span>Canva · 30 pages, one per student · Due <b>Friday, 8 January 2027</b> · 20 points (Prelim, Recitation/Participation/Seatwork)</span></div>
+    <a class="btn solid" href="https://www.canva.com/d/sFdfzxUaSUGDFsy" target="_blank" rel="noopener">Open the class book in Canva</a>
+  </div>
+  <div class="pols">
+    <div class="pol"><h3>1. Open and find your page</h3><p>Click the button above and sign in to Canva. A free account is enough. Your page number is your number on the class list, which matches your row in the attendance tracker. Pages after the last student are spares.</p><p>If your page already has someone else&rsquo;s work on it, don&rsquo;t touch it. Message your professor on MS Teams.</p></div>
+    <div class="pol"><h3>2. Fill in the top section</h3><p>Click each <code>[Type your &hellip;]</code> placeholder and replace it, brackets included:</p><ul class="pfl"><li><b>Name:</b> First name, middle initial, surname</li><li><b>Nickname:</b> what you want to be called in class</li><li><b>Year &amp; Section:</b> for example, 1st Year · BS Architecture · 6407</li><li><b>Hometown:</b> city or municipality and province only</li></ul></div>
+    <div class="pol"><h3>3. Add your photo</h3><p>Drag a clear, recent photo of yourself into the <b>Add your photo</b> frame, then delete the words in it. Use a school-appropriate photo where your face is easy to see, such as an ID-style or uniform photo. No group photos, filters or memes.</p></div>
+    <div class="pol"><h3>4. Answer the six boxes</h3><p>Type your answers in the white space under each heading. Write <b>one to three complete sentences in English</b> for each box. Be specific: name real people, places, tools or situations rather than general wishes. Keep your text inside its box.</p></div>
+    <div class="pol"><h3>5. Rules for a shared file</h3><ul class="pfl"><li>Edit <b>your own page only</b>. Don&rsquo;t move, delete, restyle or add pages.</li><li>Don&rsquo;t post phone numbers, street addresses, email addresses or ID numbers. Anyone with the link can see the class book.</li><li>Canva saves automatically. There is nothing to submit or download.</li></ul></div>
+  </div>
+
+  <h3 class="sub">What to write in each box</h3>
+  <p class="subp">Each box connects to a part of the course, so your answers help your professor plan the modules around you.</p>
+  <div class="lpgrid">
+    <div class="lpbox"><h4>My degree program and dream job</h4><p>Your program and the job or workplace you are aiming for, for example an architecture firm, a game studio or your own design practice.</p><span>Links to Module 1: your communication goals</span></div>
+    <div class="lpbox"><h4>Languages and dialects I speak</h4><p>Every language and dialect you use, and where you use each one: at home, with friends, in class, online.</p><span>Links to Module 2: language and speech communities</span></div>
+    <div class="lpbox"><h4>How I will communicate in my future field</h4><p>Who you will need to communicate with and how, for example presenting a design to a client, writing a brief, or giving feedback to a team.</p><span>Links to Modules 13&ndash;14: workplace and creative communication</span></div>
+    <div class="lpbox"><h4>A communication skill I want to improve</h4><p>One skill, named exactly (speaking in front of a group, writing emails, explaining technical ideas simply), and why it matters to you.</p><span>Links to Module 11: public speaking and persuasion</span></div>
+    <div class="lpbox"><h4>What I hope to learn in this course</h4><p>One or two concrete things you want to be able to do by the end of the semester.</p><span>Links to the course outcomes</span></div>
+    <div class="lpbox"><h4>My favorite way to share ideas</h4><p>Words, sketches, diagrams, images, video or something else, and a sentence on why it works for you.</p><span>Links to Modules 8&ndash;9: multimodal texts and visual design</span></div>
+  </div>
+
+  <h3 class="sub">How it is scored (20 points)</h3>
+  <p class="subp">Your Learner Profile is recorded as one Prelim seatwork score under Recitation, Participation and Seatwork. You can see it on the My Scores page once it is checked.</p>
+  <div class="lprub"><table>
+    <thead><tr><th>Criterion</th><th>What earns full points</th><th>Points</th></tr></thead>
+    <tbody>
+      <tr><td>Completeness</td><td>All four details in the top section, a clear photo, and an answer in all six boxes.</td><td>6</td></tr>
+      <tr><td>Purpose and specificity</td><td>Answers are specific and personal, name real situations in your field, and show you thought about your goals for this course.</td><td>6</td></tr>
+      <tr><td>Language and mechanics</td><td>Complete sentences in clear English, with correct spelling, capitalization and punctuation.</td><td>4</td></tr>
+      <tr><td>Presentation and responsible sharing</td><td>Text stays inside its box and is easy to read; the photo is appropriate; only your own page was edited; no private contact details.</td><td>4</td></tr>
+      <tr class="tot"><td colspan="2">Total</td><td>20</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note"><b>Can&rsquo;t open or edit the class book?</b> Make sure you are signed in to Canva, then open the link again. If it still says you only have view access, send a message on MS Teams.</p>
 </div></section>
 
 <!-- ============ ROADMAP ============ -->
