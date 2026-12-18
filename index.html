@@ -1,0 +1,1028 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="author" content="Carlo S. Villalona, LPT, PhD">
+<meta name="robots" content="noindex">
+<meta name="description" content="Class site for GEC 4000 Purposive Communication, UPHSD Molino Campus, 2nd Semester AY 2026–2027.">
+<title>Purposive Communication · GEC 4000</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cinzel+Decorative:wght@700;900&family=Public+Sans:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --plum:#5c0f1c;        /* hero and footer ground */
+  --plum-2:#74182a;
+  --ink:#241517;
+  --muted:#6a5759;
+  --paper:#ffffff;
+  --card:#ffffff;
+  --line:#e7d8d6;
+  --marigold:#f2b705;    /* live sessions, primary actions */
+  --teal-soft:#f8efee;   /* pale maroon tint for notes */
+  --gold-soft:#fdf1cf;
+  --display:"Public Sans",system-ui,sans-serif;
+  --head:"Source Serif 4",Georgia,serif;
+  --body:"Source Serif 4",Georgia,serif;
+  --r:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.62;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--head);line-height:1.12;margin:0;letter-spacing:-.012em}
+p{margin:0 0 1em}
+a{color:inherit}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--marigold);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+/* ---------- nav ---------- */
+.nav{position:sticky;top:0;z-index:20;background:rgba(92,15,28,.97);backdrop-filter:blur(8px);color:#fff}
+.nav .wrap{display:flex;align-items:center;gap:14px;height:56px}
+.nav .brand{font-family:var(--display);font-weight:700;text-decoration:none;white-space:nowrap}
+.nav ul{display:flex;gap:2px;list-style:none;margin:0 0 0 auto;padding:0;overflow-x:auto;scrollbar-width:none}
+.nav ul::-webkit-scrollbar{display:none}
+.nav li a{display:block;padding:7px 9px;border-radius:999px;font-family:var(--display);font-size:14px;text-decoration:none;color:#f4e0dd;white-space:nowrap}
+.nav li a:hover{color:#fff;background:rgba(255,255,255,.1)}
+.nav li a.on{background:var(--marigold);color:var(--plum)}
+
+/* ---------- hero ---------- */
+.hero{background:var(--plum);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .9fr;gap:40px;align-items:center;padding-top:72px;padding-bottom:64px}
+.hero .course{font-family:var(--display);font-size:16px;color:#f1d9d6;margin-bottom:22px}
+.hero .course b{color:var(--marigold);font-weight:700}
+.hero h1{font-size:clamp(2.4rem,5vw,3.9rem);font-weight:700;letter-spacing:-.02em}
+.hero h1 span{display:block}
+.hero h1 .l2{color:var(--marigold)}
+.hero .lede{font-size:1.15rem;color:#f8eae8;max-width:34em;margin:26px 0 30px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;font-family:var(--display);font-weight:700;font-size:16px;text-decoration:none;padding:13px 22px;border-radius:999px;border:2px solid transparent;cursor:pointer}
+.btn.solid{background:var(--marigold);color:var(--plum)}
+.btn.solid:hover{background:#ffc933}
+.btn.ghost{border-color:rgba(255,255,255,.4);color:#fff}
+.btn.ghost:hover{border-color:#fff}
+.btn.dark{background:var(--plum);color:#fff}
+.btn.dark:hover{background:var(--plum-2)}
+.btn.line{border-color:var(--plum);color:var(--plum);background:transparent}
+.btn.line:hover{background:var(--plum);color:#fff}
+
+.onion{width:100%;max-width:440px;justify-self:end}
+.onion text{font-family:var(--display);font-size:13px;fill:#fff}
+.onion .cap{font-size:12px;fill:#f1d9d6}
+.onion circle{transform-origin:220px 220px;animation:grow .9s cubic-bezier(.2,.7,.2,1) both}
+.onion circle:nth-of-type(2){animation-delay:.08s}
+.onion circle:nth-of-type(3){animation-delay:.16s}
+.onion circle:nth-of-type(4){animation-delay:.24s}
+.onion circle:nth-of-type(5){animation-delay:.32s}
+@keyframes grow{from{transform:scale(.2);opacity:0}to{transform:scale(1);opacity:1}}
+@media (prefers-reduced-motion:reduce){.onion circle{animation:none}html{scroll-behavior:auto}}
+
+.notice{background:var(--gold-soft);border-bottom:1px solid #ecd48a;color:var(--ink)}
+.notice .wrap{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;padding-top:16px;padding-bottom:16px;font-size:16.5px;line-height:1.45}
+.notice strong{font-family:var(--display);color:var(--plum)}
+.facts{background:var(--plum-2);color:#fff;border-top:4px solid var(--marigold)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.facts div{padding:22px 20px 22px 0;border-right:1px solid rgba(255,255,255,.14);margin-right:20px}
+.facts div:last-child{border:0;margin:0}
+.facts dt{font-family:var(--display);font-size:14px;color:#f1d9d6;margin-bottom:4px}
+.facts dd{margin:0;font-family:var(--display);font-weight:600;font-size:17px;line-height:1.3}
+dl{margin:0}
+
+/* ---------- sections ---------- */
+section{padding:84px 0 12px}
+.head{max-width:44em;margin-bottom:34px}
+.head h2{font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:700;margin-bottom:12px}
+.head p{color:var(--muted);margin:0}
+h3{font-size:1.3rem;font-weight:700}
+.tag{display:inline-block;font-family:var(--display);font-size:13.5px;font-weight:700;padding:3px 11px;border-radius:999px;line-height:1.5}
+.tag.live{background:var(--marigold);color:var(--plum)}
+.tag.self{background:#fff;color:var(--plum);box-shadow:inset 0 0 0 1.5px var(--plum)}
+.tag.due{background:var(--plum);color:#fff}
+.tag.a{background:var(--gold-soft);color:var(--plum)}
+.tag.b{background:var(--gold-soft);color:var(--plum)}
+.tag.c{background:var(--gold-soft);color:var(--plum)}
+
+/* start here */
+.start{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:16px}
+.doc{box-shadow:0 1px 0 var(--line);display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;text-decoration:none;transition:border-color .15s,transform .15s}
+.doc:hover{border-color:var(--plum);transform:translateY(-2px)}
+.doc h3{margin-bottom:8px}
+.doc p{font-size:16px;color:var(--muted);margin:0 0 18px}
+.doc .go{margin-top:auto;font-family:var(--display);font-weight:700;font-size:15px;color:var(--plum);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--marigold);text-decoration-thickness:2px}
+.doc.first{grid-row:span 2;background:var(--plum);color:#fff;border-color:var(--plum);justify-content:flex-end;min-height:300px}
+.doc.first h3{font-size:2rem}
+.doc.first p{color:#f4e0dd;font-size:17px}
+.doc.first .go{color:var(--marigold)}
+.doc.first .n{font-family:var(--display);font-size:15px;color:var(--marigold);margin-bottom:auto}
+
+/* schedule */
+.weeks{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.week{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.week header{padding:18px 20px 14px;border-bottom:1px solid var(--line)}
+.week header .wk{font-family:var(--head);font-weight:700;font-size:1.5rem}
+.week header .dt{font-family:var(--display);font-size:15px;color:var(--muted)}
+.week h4{font-size:1.05rem;font-weight:700;line-height:1.25;margin-top:10px}
+.slot{padding:14px 20px;border-bottom:1px dashed var(--line);font-size:16px;line-height:1.45}
+.slot:last-child{border:0}
+.slot .when{font-family:var(--display);font-size:14px;color:var(--muted);display:block;margin:6px 0 2px}
+.slot.liveb{background:var(--gold-soft)}
+.slot.dueb{background:#fcf7f6;margin-top:auto}
+.slot.dueb .tag{border-radius:8px;margin-bottom:4px}
+.slot b{font-family:var(--display)}
+.exams{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.exam{background:var(--plum);color:#fff;border-radius:var(--r);padding:22px 24px}
+.exam h3{margin:12px 0 4px;font-size:1.4rem}
+.exam .xd{margin:0;font-family:var(--display);color:var(--marigold);font-weight:600}
+.key{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:18px;font-family:var(--display);font-size:15px;color:var(--muted)}
+
+/* modules */
+.mods{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.mod{display:grid;grid-template-columns:64px 1fr auto auto;gap:18px;align-items:center;padding:18px 22px;border-bottom:1px solid var(--line);text-decoration:none}
+.mod:last-child{border:0}
+.mod:hover{background:#fdf9f8}
+.mod .no{font-family:var(--head);font-weight:700;font-size:1.7rem;color:var(--plum)}
+.mod .t{font-family:var(--head);font-weight:700;font-size:1.1rem;line-height:1.25}
+.mod .s{font-size:15.5px;color:var(--muted);display:block;font-family:var(--body);font-weight:400;margin-top:3px}
+.mod .open{font-family:var(--display);font-weight:700;font-size:15px;color:var(--plum);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--marigold);text-decoration-thickness:2px}
+.mod.zero,.mod.zero:hover{background:var(--gold-soft)}
+.wkrow{padding:10px 22px;background:#f6eceb;font-family:var(--display);font-weight:700;font-size:15px;border-bottom:1px solid var(--line)}
+
+/* tasks */
+.tasks{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.task{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.task .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:10px}
+.task .pct{font-family:var(--head);font-weight:700;font-size:2rem;color:var(--plum);white-space:nowrap}
+.task h3{margin-bottom:10px}
+.task p{font-size:16.5px}
+.task .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.note{background:var(--teal-soft);border-radius:var(--r);padding:18px 22px;margin-top:16px;font-size:16.5px}
+.note b{font-family:var(--display)}
+
+/* conference */
+.conf{background:var(--plum);color:#fff;margin-top:84px;padding:84px 0}
+.conf .head p{color:#f4e0dd}
+.strands{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:28px}
+.strand{background:#fff;color:var(--ink);border-radius:var(--r);padding:24px;display:flex;flex-direction:column}
+.strand .who{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-family:var(--display);font-size:15px;color:var(--muted)}
+.strand h3{margin-bottom:10px;font-size:1.2rem;line-height:1.2}
+.strand p{font-size:16px}
+.strand details{margin:0 0 16px;font-size:15.5px}
+.strand summary{font-family:var(--display);font-weight:700;cursor:pointer;color:var(--plum)}
+.strand ol{margin:10px 0 0;padding-left:20px}
+.strand li{margin-bottom:6px}
+.strand .btn{margin-top:auto;text-align:center;font-size:15px;padding:11px 16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.two>*,.three>*{min-width:0}
+.panel code{overflow-wrap:anywhere}
+.panel{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:var(--r);padding:26px}
+.panel h3{margin-bottom:14px}
+.run{list-style:none;margin:0;padding:0;font-size:16px}
+.run li{display:grid;grid-template-columns:104px 1fr;gap:12px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.run li:last-child{border:0}
+.run .tm{font-family:var(--display);font-weight:700;color:var(--marigold)}
+.rules{margin:0;padding-left:20px;font-size:16.5px}
+.rules li{margin-bottom:8px}
+.rub{width:100%;border-collapse:collapse;font-size:16px}
+.rub td{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.rub td:last-child{text-align:right;font-family:var(--display);font-weight:700;color:var(--marigold);width:56px}
+.rub tr:last-child td{border:0;font-family:var(--display);font-weight:700}
+.fine{margin:16px 0 0;font-size:16px}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.86em;background:rgba(255,255,255,.12);padding:2px 7px;border-radius:6px}
+
+/* ---------- about, outcomes, the field ---------- */
+.about{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:start}
+.about .prose p{max-width:38em}
+.about .prose p:first-child{font-size:1.18rem;line-height:1.55}
+.aside{border-left:4px solid var(--marigold);padding:4px 0 4px 22px}
+.aside h3{font-size:1.1rem;margin-bottom:8px}
+.aside p{font-size:16.5px}
+.aside ul{margin:0 0 18px;padding-left:18px;font-size:16px}
+.aside li{margin-bottom:4px}
+.sub{font-size:1.45rem;font-weight:700;margin:52px 0 8px}
+.subp{color:var(--muted);max-width:44em;margin:0 0 22px}
+.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.level{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--plum);border-radius:var(--r);padding:22px 24px}
+.level .lv{font-family:var(--display);font-size:14px;font-weight:700;color:var(--muted)}
+.level h3{margin:4px 0 8px}
+.level p{margin:0;font-size:16.5px}
+.chain{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:20px 0 0;padding:0;font-family:var(--display);font-weight:700;font-size:15px}
+.chain li{background:var(--plum);color:#fff;padding:9px 16px;border-radius:999px;display:flex;align-items:center}
+.chain li:not(:last-child)::after{content:"";width:0;height:0;border:5px solid transparent;border-left:7px solid var(--marigold);margin-left:10px;margin-right:-8px}
+.chain li:last-child{background:var(--marigold);color:var(--plum)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0;font-family:var(--display);font-size:14.5px}
+.chips li{border:1px solid var(--line);border-radius:999px;padding:6px 14px;background:#fff}
+.clos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 40px;border-top:1px solid var(--line)}
+.clos li{display:grid;grid-template-columns:74px 1fr;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
+.clos .n{font-family:var(--display);font-weight:700;font-size:14px;color:var(--plum);background:var(--gold-soft);border-radius:8px;padding:4px 0;text-align:center;align-self:start}
+.clos b{font-family:var(--head);font-size:1.08rem;display:block;margin-bottom:2px}
+.clos span{font-size:16px;color:#3d2c2e}
+.themes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.theme{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px 24px}
+.theme .lv{font-family:var(--display);font-size:14px;font-weight:700;color:var(--muted)}
+.theme h3{font-size:1.12rem;line-height:1.25;margin:4px 0 10px}
+.theme ul{margin:0;padding-left:18px;font-size:15.5px;line-height:1.5}
+.theme li{margin-bottom:5px}
+.qs{margin:0;padding-left:26px;columns:2;column-gap:44px;font-size:16.5px}
+.qs li{break-inside:avoid;margin-bottom:12px;padding-left:4px}
+.qs li::marker{font-family:var(--display);font-weight:700;color:var(--plum)}
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:99px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.tl li{display:grid;grid-template-columns:76px 1fr;gap:48px;padding:0 0 22px;position:relative}
+.tl li::before{content:"";position:absolute;left:93px;top:8px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--plum)}
+.tl li.pivot::before{background:var(--marigold)}
+.tl .yr{font-family:var(--head);font-weight:700;font-size:1.35rem;color:var(--plum);text-align:right;line-height:1.3}
+.tl b{font-family:var(--head);font-size:1.08rem;display:block}
+.tl span{font-size:16px;color:#3d2c2e;display:block;max-width:44em}
+.scholars{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 36px}
+.scholars h3{font-size:1.05rem;padding-bottom:8px;border-bottom:2px solid var(--plum);margin-bottom:10px}
+.scholars ul{list-style:none;margin:0;padding:0;font-size:15.5px;line-height:1.45}
+.scholars li{padding:6px 0;border-bottom:1px solid var(--line)}
+.scholars li b{font-family:var(--display);font-weight:600;display:block}
+.scholars li span{color:var(--muted)}
+.bm{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.45;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.bm th{font-family:var(--display);font-size:14px;text-align:left;background:var(--plum);color:#fff;padding:12px 16px}
+.bm td{padding:12px 16px;border-top:1px solid var(--line);vertical-align:top}
+.bm td:first-child{font-family:var(--display);font-weight:600;width:27%}
+.bm .loc{background:#fcf7f6;font-family:var(--display);font-weight:700;font-size:14px;color:var(--plum)}
+.bmnote{font-size:15px;color:var(--muted);margin:10px 0 0}
+.regs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+
+/* professor */
+.prof{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:start}
+.portrait{position:relative;margin:0 14px 14px 0}
+.portrait::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:3px solid var(--marigold);border-radius:var(--r)}
+.portrait img{position:relative;display:block;width:100%;height:auto;border-radius:var(--r);background:var(--plum)}
+.prof .role{font-family:var(--display);font-weight:600;color:var(--plum);margin:6px 0 18px}
+.prof h3.nm{font-size:1.9rem}
+.prof .bio p{max-width:40em}
+.creds{display:grid;grid-template-columns:1fr 1fr;gap:28px 40px;margin-top:26px}
+.creds h4{font-family:var(--display);font-size:14px;font-weight:700;color:var(--muted);letter-spacing:0;margin-bottom:10px;padding-bottom:8px;border-bottom:2px solid var(--plum)}
+.creds ul{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.45}
+.creds li{padding:7px 0;border-bottom:1px solid var(--line)}
+.creds li span{display:block;font-family:var(--display);font-size:14px;color:var(--muted)}
+
+/* profile */
+.profile{display:grid;grid-template-columns:1fr 1.1fr;gap:28px;align-items:start}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.sheet h3{margin-bottom:14px}
+.fields{list-style:none;margin:0;padding:0;columns:2;column-gap:28px;font-size:16px}
+.fields li{break-inside:avoid;padding:8px 0;border-bottom:1px solid var(--line)}
+.steps{margin:0 0 22px;padding-left:22px}
+.steps li{margin-bottom:8px}
+.profile .note{margin-top:24px}
+
+/* readings */
+.read details{background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin-bottom:12px}
+.read summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 24px;font-family:var(--display);font-weight:700;font-size:1.15rem}
+.read summary::-webkit-details-marker{display:none}
+.read summary small{font-weight:400;font-size:15px;color:var(--muted)}
+.read summary::after{content:"+";font-size:1.6rem;font-weight:400;color:var(--plum);line-height:1}
+.read details[open] summary::after{content:"\2212"}
+.read ol{margin:0;padding:0 24px 18px 46px;font-size:16.5px}
+.read li{padding:10px 0;border-top:1px solid var(--line)}
+.read li a{font-family:var(--display);font-weight:700;font-size:15px;color:var(--plum);text-underline-offset:4px;text-decoration-color:var(--marigold);text-decoration-thickness:2px}
+.read .opt{font-family:var(--display);font-size:13.5px;color:var(--muted)}
+
+/* grading */
+.bars{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px 26px}
+.bar{display:grid;grid-template-columns:minmax(220px,1.3fr) 2fr 56px;gap:18px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.bar:last-child{border:0}
+.bar .nm{font-family:var(--head);font-weight:700;font-size:1.02rem;line-height:1.25}
+.bar .nm small{display:block;font-family:var(--body);font-weight:400;font-size:15px;color:var(--muted)}
+.bar .track{height:14px;background:#f6eceb;border-radius:999px;overflow:hidden}
+.bar .track i{display:block;height:100%;background:var(--plum);border-radius:999px}
+.bar.big .track i{background:var(--marigold)}
+.bar .v{font-family:var(--head);font-weight:700;font-size:1.3rem;text-align:right}
+.stds{columns:2;column-gap:40px;margin:14px 0 0;padding-left:20px;font-size:16.5px}
+.stds li{break-inside:avoid;margin-bottom:6px}
+
+/* policies */
+.pols{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pol{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;font-size:16.5px}
+.pol h3{margin-bottom:12px}
+.pol ul{margin:0;padding-left:20px}
+.pol li{margin-bottom:8px}
+.pol b{font-family:var(--display)}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:10px;background:#f6eceb;border-radius:10px;padding:10px 12px;margin:0 0 14px;font-family:var(--display);font-size:15px;word-break:break-all}
+.mail button{font-family:var(--display);font-weight:700;font-size:14px;border:0;background:var(--plum);color:#fff;border-radius:999px;padding:6px 14px;cursor:pointer}
+
+/* quote and footer */
+.quote{padding:96px 0}
+.quote blockquote{margin:0;max-width:22em;font-family:var(--head);font-weight:600;font-size:clamp(1.6rem,3.6vw,2.6rem);line-height:1.16;letter-spacing:-.02em}
+.quote blockquote mark{background:linear-gradient(transparent 62%,var(--marigold) 62%);color:inherit}
+.quote cite{display:block;margin-top:20px;font-style:normal;font-family:var(--display);font-size:15px;color:var(--muted)}
+footer{background:var(--plum);color:#f1d9d6;padding:36px 0;font-size:15.5px}
+footer p{margin:0;max-width:52em}
+
+@media (max-width:920px){
+  .hero .wrap{grid-template-columns:1fr;padding-top:48px}
+  .onion{justify-self:start;max-width:340px}
+  .facts .wrap{grid-template-columns:1fr 1fr}
+  .facts div{border:0;margin:0;padding:16px 12px 16px 0}
+  .prof,.creds,.about,.levels,.clos,.themes,.scholars,.regs,.start,.weeks,.exams,.tasks,.strands,.two,.profile,.pols{grid-template-columns:1fr}
+  .doc.first{grid-row:auto;min-height:0}
+  .doc.first .n{margin-bottom:28px}
+  .mod{grid-template-columns:44px 1fr;gap:6px 14px}
+  .mod .tag,.mod .open{grid-column:2;justify-self:start}
+  .bar{grid-template-columns:1fr 52px}
+  .bar .track{grid-column:1/-1;grid-row:2}
+  .portrait{max-width:260px}
+  .fields,.stds,.qs{columns:1}
+  .tl::before{left:63px}.tl li{grid-template-columns:48px 1fr;gap:34px}.tl li::before{left:57px}.tl .yr{font-size:1.05rem}
+  .bm thead{display:none}.bm,.bm tbody,.bm tr,.bm td{display:block;width:100%!important}.bm td{border-top:0;padding:4px 16px}.bm tr{border-top:1px solid var(--line);padding:10px 0}
+  section{padding-top:60px}
+  .nav .brand{display:none}
+  .nav ul{margin-left:-8px}
+}
+@media (max-width:480px){body{font-size:17px}.wrap{padding:0 16px}.facts .wrap{grid-template-columns:1fr}}
+
+/* ---------- additions for MAEEMNGT 2211 ---------- */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero.banner{padding:0}
+.hero.banner picture{display:block;max-width:1400px;margin:0 auto}
+.bannerimg{display:block;width:100%;height:auto}
+.hero.banner .wrap{display:block;padding-top:22px;padding-bottom:34px}
+.hero.banner .btns{justify-content:center}
+.hero.banner .mobtext{display:none}
+.hero.banner .lede{margin:10px 0 22px;font-size:1.05rem}
+.hero.banner .course{margin-bottom:0}
+@media (max-width:700px){.hero.banner .mobtext{display:block}.hero.banner .btns{justify-content:flex-start}.hero.banner .wrap{padding-top:18px}}
+
+
+.dom{width:100%;max-width:440px;justify-self:end}
+.dom text{font-family:var(--display);font-size:12.5px;fill:#fff;font-weight:600}
+.dom .cap{font-size:12px;fill:#f1d9d6;font-weight:400}
+.dom line{stroke:rgba(255,255,255,.28);stroke-width:2}
+.dom g{transform-origin:220px 205px;animation:grow .9s cubic-bezier(.2,.7,.2,1) both}
+.dom g:nth-of-type(2){animation-delay:.08s}.dom g:nth-of-type(3){animation-delay:.16s}.dom g:nth-of-type(4){animation-delay:.24s}.dom g:nth-of-type(5){animation-delay:.32s}.dom g:nth-of-type(6){animation-delay:.4s}
+@media (prefers-reduced-motion:reduce){.dom g{animation:none}}
+.slot .sub{font-family:var(--display);font-weight:700;font-size:14px;color:var(--plum);white-space:nowrap;text-underline-offset:3px;text-decoration-color:var(--marigold);text-decoration-thickness:2px}
+.week.now{border-color:var(--plum);box-shadow:0 0 0 2px var(--plum)}
+.week.now header .wk::after{content:"This week";font-family:var(--display);font-size:13px;font-weight:700;background:var(--marigold);color:var(--plum);padding:3px 10px;border-radius:999px;margin-left:10px;vertical-align:middle}
+.exam p{margin:8px 0 0;font-size:16px;color:#f8eae8}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:16px}
+.run.sm li{grid-template-columns:96px 1fr;font-size:15.5px}
+.panel .sm-note{font-size:15px;color:#f1d9d6;margin:12px 0 0}
+.conf h3.csub{font-size:1.45rem;margin:44px 0 18px}
+.strand .sub2{font-size:15px;color:var(--muted);margin:0 0 12px}
+.strand details{margin-bottom:0}
+.task .pct small{display:block;font-family:var(--display);font-size:13px;font-weight:600;color:var(--muted);text-align:right;line-height:1.2}
+.tbtns{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:18px}.tbtns .btn{font-size:15px;padding:10px 20px}
+.task .go{display:inline-block;font-family:var(--display);font-weight:700;font-size:15px;color:var(--plum);text-underline-offset:4px;text-decoration-color:var(--marigold);text-decoration-thickness:2px}
+.gradegrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.gradegrid h3{margin:0 0 12px}
+.formula{font-family:var(--head);font-weight:700;font-size:1.25rem;color:var(--plum)}
+.scale{width:100%;border-collapse:collapse;font-size:16px;margin-top:10px}
+.scale td{padding:7px 0;border-bottom:1px solid var(--line)}
+.scale td:nth-child(2){font-family:var(--display);font-weight:700;text-align:center;width:70px}
+.scale td:last-child{text-align:right;color:var(--muted)}
+.themes .theme .dm{font-family:var(--display);font-size:13.5px;color:var(--plum);background:var(--gold-soft);border-radius:8px;padding:3px 9px;display:inline-block;margin-bottom:10px}
+.note a,.subp a,.head a{color:var(--plum);text-underline-offset:3px;text-decoration-color:var(--marigold);text-decoration-thickness:2px}
+@media (max-width:920px){.start .doc{grid-column:auto!important}.three,.gradegrid{grid-template-columns:1fr}.dom{justify-self:start;max-width:340px}}
+/* ---------- additions for class site ---------- */
+.hero.banner .titleblock{text-align:center;max-width:50em;margin:0 auto}
+.hero.banner .titleblock .course{margin:0 0 8px}
+.hero.banner h1.ttl{font-size:clamp(2rem,4.4vw,3.2rem)}
+.hero.banner .titleblock .lede{margin:12px auto 24px;max-width:38em}
+@media (max-width:700px){.hero.banner .titleblock{text-align:left}}
+.roadmap{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.term{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.term header{padding:18px 20px 14px;border-bottom:1px solid var(--line);background:#fcf7f6}
+.term header .wk{font-family:var(--display);font-size:14px;font-weight:700;color:var(--muted)}
+.term header h3{margin-top:4px}
+.wkslot{padding:14px 20px;border-bottom:1px dashed var(--line);font-size:16px;line-height:1.45}
+.wkslot:last-child{border:0}
+.wkslot .w{font-family:var(--display);font-weight:700;font-size:14px;color:var(--plum);display:block;margin-bottom:2px}
+.wkslot .out{display:block;font-family:var(--display);font-size:14px;color:var(--muted);margin-top:4px}
+.wkslot.ex{background:var(--plum);color:#fff;margin-top:auto}
+.wkslot.ex .w{color:var(--marigold)}
+.wkslot.ex b{font-family:var(--display)}
+.mod{grid-template-columns:64px 1fr auto auto}
+.mod .open+.open{margin-left:0}
+.mod .open.soft{color:var(--muted);text-decoration-color:var(--line)}
+.refs{margin:0;padding-left:22px;font-size:16.5px}
+.refs li{margin-bottom:12px;padding-left:2px}
+.consult{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:920px){.roadmap,.consult{grid-template-columns:1fr}.mod .open{grid-column:2;justify-self:start}}
+.mod{grid-template-columns:64px 1fr auto auto auto auto}
+.mod .tk{display:block;font-family:var(--display);font-weight:400;font-size:14.5px;color:var(--ink);margin-top:6px}
+.mod .tk b{font-weight:700}
+.mod .fn{display:block;font-family:var(--display);font-weight:400;font-size:14px;color:var(--muted);margin-top:3px}
+.mod .fn code{background:var(--gold-soft);color:var(--plum);font-size:13px;padding:2px 7px;border-radius:6px;overflow-wrap:anywhere}
+.mod .open.sbm{background:var(--plum);color:#fff;text-decoration:none;padding:7px 14px;border-radius:999px}
+.mod .open.sbm:hover{background:var(--plum-2)}
+.howsub{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--marigold);border-radius:var(--r);padding:22px 26px;margin-bottom:18px;font-size:16.5px}
+.howsub h3{margin-bottom:10px}
+.howsub ol{margin:0;padding-left:22px}
+.howsub li{margin-bottom:8px}
+.howsub code{background:var(--gold-soft);color:var(--plum);padding:2px 8px;border-radius:6px;overflow-wrap:anywhere}
+@media (max-width:920px){.mod{grid-template-columns:44px 1fr;row-gap:8px}.mod .open,.mod .open.sbm{grid-column:2;justify-self:start}.mod .no{grid-row:1;align-self:start}}
+
+/* further reading (weekly) */
+.mod .open.alt{color:var(--muted);text-decoration-color:var(--line)}
+.rintro{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;margin-bottom:28px;font-size:16.5px}
+.check{background:var(--gold-soft);border-radius:var(--r);padding:20px 24px;font-size:16px}
+.check h3{font-size:1.1rem;margin-bottom:8px}
+.check ul{margin:0;padding-left:18px}
+.check li{margin-bottom:4px}
+.rterm{border:1px solid var(--line);border-radius:var(--r);margin-bottom:14px;background:var(--card);overflow:hidden}
+.rterm summary{list-style:none;cursor:pointer;padding:18px 22px;font-family:var(--head);font-weight:700;font-size:1.3rem;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.rterm summary::-webkit-details-marker{display:none}
+.rterm summary::after{content:"+";font-family:var(--display);color:var(--plum);font-size:1.4rem;line-height:1}
+.rterm[open] summary::after{content:"\2013"}
+.rterm summary span{font-family:var(--display);font-weight:600;font-size:14px;color:var(--muted);margin-left:auto}
+.rterm[open] summary{border-bottom:1px solid var(--line);background:#fdf9f8}
+.rgrid{padding:6px 22px 10px}
+.rblock{padding:18px 0;border-bottom:1px dashed var(--line);scroll-margin-top:80px}
+.rblock:last-child{border:0}
+.rblock h4{font-size:1.12rem;margin-bottom:10px}
+.rblock h4 span{display:inline-block;font-family:var(--display);font-size:13px;font-weight:700;background:var(--plum);color:#fff;border-radius:999px;padding:2px 10px;margin-right:10px;vertical-align:2px}
+.rl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.rl li{border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;background:#fff}
+.rl a{font-family:var(--head);font-weight:700;font-size:1.04rem;line-height:1.3;color:var(--plum);text-decoration-color:var(--marigold);text-underline-offset:3px}
+.rl .pub{font-family:var(--display);font-size:13.5px;color:var(--muted);margin:4px 0 6px}
+.rl .why{font-size:15.5px;line-height:1.5}
+@media (max-width:920px){.rintro{grid-template-columns:1fr}.rl{grid-template-columns:1fr}}
+@media print{.rterm{break-inside:avoid}details.rterm>div{display:block}}
+
+/* ===== Seasonal artistry (Christmas -> New Year -> Lunar New Year), added by assets/season.js ===== */
+.hero.has-season .wrap{position:relative;z-index:2}
+.season-layer{position:absolute;left:0;right:0;bottom:0;z-index:1;pointer-events:none;overflow:hidden}
+.season-snow{position:absolute;inset:0;width:100%;height:100%}
+.season-wave{position:absolute;top:0;left:0;right:0;height:44px}
+.season-wave svg{display:block}
+.season-wave .lt{animation:season-glow 3.2s ease-in-out infinite}
+.season-wave .lt:nth-of-type(3n){animation-delay:1.1s}
+.season-wave .lt:nth-of-type(3n+1){animation-delay:2.1s}
+@keyframes season-glow{0%,100%{opacity:1}50%{opacity:.4}}
+.season-bubble{position:relative;display:inline-block;margin:26px auto 16px;padding:9px 20px;border-radius:18px;background:#fffaf0;color:var(--plum);font-family:var(--display);font-size:15.5px;line-height:1.35;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.season-bubble b{font-weight:700;margin-right:4px}
+.season-bubble span{color:#7a4a3a}
+.season-bubble::after{content:"";position:absolute;left:28px;bottom:-9px;border:10px solid transparent;border-bottom:0;border-top-color:#fffaf0}
+.season-lunar .season-bubble{background:#c8102e;color:#fff;border:1.5px solid #f2b705}
+.season-lunar .season-bubble span{color:#ffe7a3}
+.season-lunar .season-bubble::after{border-top-color:#c8102e}
+.season-tag{position:absolute;top:20px;width:168px;display:none}
+.season-tag-l{left:max(20px,calc((100% - 1180px)/2))}
+.season-tag-r{right:max(20px,calc((100% - 1180px)/2))}
+.season-tag .str{display:block;width:1.5px;height:26px;margin:0 auto;background:#f2b705}
+.season-tag .card{position:relative;background:#fdf1cf;color:#3a1218;border-radius:6px 6px 10px 10px;padding:18px 14px 12px;font-family:var(--display);font-size:13px;line-height:1.35;box-shadow:0 8px 20px rgba(0,0,0,.25);transform:rotate(-2deg)}
+.season-tag-r .card{transform:rotate(2deg)}
+.season-tag .card::before{content:"";position:absolute;top:6px;left:50%;width:9px;height:9px;margin-left:-4.5px;border-radius:50%;background:var(--plum);box-shadow:0 0 0 2px #f2b705}
+.season-tag .k{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#8a5a2b;margin-bottom:4px}
+.season-tag .w{display:block;font-family:var(--head);font-size:1.9rem;line-height:1.1;color:#9b1c2c}
+.season-tag .g{display:block;color:#5a3a30;margin-top:2px}
+.season-tag ol{margin:2px 0 6px;padding-left:16px}
+.season-tag li{margin-bottom:2px}
+.season-tag p{margin:0 0 6px}
+.season-tag .m{display:block;border-top:1px dashed #d8b980;padding-top:5px;font-size:11.5px;color:#8a5a2b}
+.season-lunar .season-tag .card{background:#c8102e;color:#fff4d6}
+.season-lunar .season-tag .card::before{background:#f2b705;box-shadow:0 0 0 2px #fff4d6}
+.season-lunar .season-tag .k,.season-lunar .season-tag .m{color:#ffd36b;border-color:#f2b705}
+.season-lunar .season-tag .g{color:#ffe7a3}
+.season-lunar .season-tag .w.fu{font-size:3rem;color:#f2b705;text-align:center;transform:rotate(180deg)}
+@media (min-width:1240px){.season-tag{display:block}}
+@media (max-width:700px){.season-bubble{font-size:14px;margin-top:22px}}
+@media (prefers-reduced-motion:reduce){.season-wave .lt{animation:none}}
+@media print{.season-layer,.season-bubble{display:none}}
+
+.start .doc .go2{display:block;margin-top:10px;font-family:var(--display,system-ui);font-weight:600;font-size:15.5px}
+.start .doc .go2 a{color:var(--plum,#5c0f1c);text-decoration:none;border-bottom:2px solid var(--marigold,#f2b705);padding-bottom:1px}
+.start .doc .go2 a:hover{color:#000}
+.start div.doc .go2:first-of-type{margin-top:auto}
+
+.season-tag .w.sm{font-size:1.25rem;line-height:1.2;margin:2px 0}
+.season-tag .w.cj{font-size:3rem;color:#f2b705;text-align:center}
+.mod .lk .open.alt{order:5}
+
+/* ---------- Course banner: title over the panorama ---------- */
+.hero.banner .stage{position:relative;max-width:1400px;margin:0 auto}
+.hero.banner .stage picture{max-width:none}
+.hero.banner .stage::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse 46% 40% at 50% 47%,rgba(30,4,8,.72) 0%,rgba(30,4,8,.45) 45%,rgba(30,4,8,0) 78%)}
+.overlay{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 4%;transform:translateY(-3%)}
+.overlay .code{font-family:"Cinzel",Georgia,serif;font-weight:700;letter-spacing:.42em;padding-left:.42em;
+  font-size:clamp(.8rem,1.9vw,1.55rem);color:#fbe7a6;text-shadow:0 2px 6px rgba(0,0,0,.85);margin:0 0 .25em}
+.overlay .code::before,.overlay .code::after{content:"";display:inline-block;vertical-align:middle;width:clamp(18px,4vw,64px);height:1px;margin:0 .7em;
+  background:linear-gradient(90deg,rgba(242,183,5,0),#f2d27a,rgba(242,183,5,0))}
+.overlay .big{margin:0;font-family:"Cinzel Decorative","Cinzel",Georgia,serif;font-weight:900;line-height:1.02;letter-spacing:.02em;
+  font-size:clamp(1.9rem,6.6vw,5.6rem);
+  background:linear-gradient(180deg,#fff6d6 0%,#f7d77b 38%,#d79a1c 62%,#fbe3a0 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 3px 2px rgba(40,6,10,.9)) drop-shadow(0 0 18px rgba(0,0,0,.55))}
+.overlay .tag{margin:.55em 0 0;font-family:var(--head);font-style:italic;color:#fff3dc;font-size:clamp(.78rem,1.6vw,1.3rem);text-shadow:0 2px 6px rgba(0,0,0,.9)}
+@media (max-width:700px){.hero.banner .stage::after{background:radial-gradient(ellipse 70% 52% at 50% 48%,rgba(30,4,8,.75),rgba(30,4,8,0) 85%)}}
+.mod.wl{grid-template-columns:64px minmax(0,1fr) minmax(0,1.05fr)}
+.mod .lk{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:flex-end}
+.mod .lk .open{grid-column:auto;justify-self:auto;white-space:nowrap}
+.mod .lk .sbm{order:9}
+@media (max-width:920px){.mod.wl{grid-template-columns:44px 1fr}.mod .lk{grid-column:2;justify-content:flex-start}}
+.mod .open.qz{background:var(--gold-soft)}
+.mod .open.vid{background:#f8efee}
+.texts{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:8px}
+.texts a{display:block;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;background:#fff}
+.texts a:hover{border-color:var(--plum-2)}
+.texts b{display:block;font-family:var(--head)}
+.texts span{display:block;font-size:15px;color:var(--muted)}
+/* ---------- deadlines and task buttons ---------- */
+.due{font-family:var(--display);font-size:13px;font-weight:700;color:var(--plum);background:var(--gold-soft);border:1px solid #ecd48a;border-radius:999px;padding:2px 10px;white-space:nowrap}
+.mod .lk .act{order:9;display:inline-flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:flex-end}
+@media (max-width:920px){.mod .lk .act{justify-content:flex-start}}
+.mod .lk .open.task{background:#fff;color:var(--plum);text-decoration:none;padding:6px 14px;border-radius:999px;border:1.5px solid var(--plum)}
+.mod .lk .open.task:hover{background:var(--plum);color:#fff}
+.tpage .open,.pol .open{font-family:var(--display);font-weight:700;font-size:15px;color:var(--plum);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--marigold);text-decoration-thickness:2px}
+.tpage .open.alt{color:var(--muted);text-decoration-color:var(--line)}
+.mod{scroll-margin-top:84px}
+.mod:target{box-shadow:inset 0 0 0 3px var(--marigold)}
+.pol .open{display:inline-block;margin-top:12px}
+.pfl{margin:8px 0 8px 18px;padding:0}.pfl li{margin:3px 0}.pol code{font-size:13px;background:#fff4d6;padding:1px 5px;border-radius:4px;word-break:break-all}
+/* ---------- tasks page ---------- */
+.tpage{padding:56px 0 12px}
+.tterm{font-size:clamp(1.5rem,3vw,2rem);margin:44px 0 16px;color:var(--plum)}
+.tterm span{display:block;font-family:var(--display);font-size:14px;font-weight:600;color:var(--muted);letter-spacing:.04em;margin-top:4px}
+.tcard{background:var(--card,#fff);border:1px solid var(--line);border-radius:var(--r);padding:22px 26px;margin-bottom:18px;scroll-margin-top:84px}
+.tcard:target{box-shadow:0 0 0 3px var(--marigold)}
+.thd{display:flex;gap:16px;align-items:center;margin-bottom:6px}
+.thd .no{font-family:var(--display);font-weight:700;font-size:1.6rem;color:var(--marigold);min-width:2.2ch}
+.thd .wk{font-family:var(--display);font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.thd h3{margin:2px 0 0}
+.tsec h4{font-size:1.05rem;margin:16px 0 6px;color:var(--plum)}
+.tsec ol{margin:0;padding-left:22px}.tsec li{margin-bottom:6px;font-size:16.5px}
+.tsec table{border-collapse:collapse;width:100%;max-width:560px;font-size:16px}
+.tsec td{padding:7px 0;border-bottom:1px solid var(--line)}
+.tsec td:last-child{text-align:right;font-family:var(--display);font-weight:700;color:var(--plum);width:5em}
+.tsec tr.tot td{border-bottom:0;border-top:2px solid var(--plum);font-weight:700;padding-top:9px}
+.tsec code{font-size:14.5px;word-break:break-all}
+.tft{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;border-top:1px solid var(--line);margin-top:16px;padding-top:14px}
+.tdue{font-size:15px;color:var(--muted);margin-right:auto}
+.tdue b{color:var(--plum);font-family:var(--display)}
+.tft .open.subm{background:var(--plum);color:#fff;text-decoration:none;padding:7px 14px;border-radius:999px}
+.tft .open.subm:hover{background:var(--plum-2)}
+.tjump{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:14px}
+.hero.banner h1.ttl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* GEC 4000 banner: the title sits in the open area on the left of the image */
+.stage::after,.hero.banner .stage::after{background:linear-gradient(90deg,rgba(255,250,242,.55) 0%,rgba(255,250,242,.25) 32%,rgba(255,250,242,0) 46%)!important}
+.overlay{right:auto;width:42%;align-items:flex-start;text-align:left;padding:0 0 0 4.5%;transform:none}
+.overlay .code{color:#7a1315;text-shadow:none;padding-left:0;letter-spacing:.32em}
+.overlay .code::before{display:none}
+.overlay .code::after{background:linear-gradient(90deg,#b8860b,rgba(184,134,11,0))}
+.overlay .big{filter:none!important;background:none!important;-webkit-text-fill-color:#5c0f1c!important;color:#5c0f1c;text-shadow:0 1px 0 rgba(255,255,255,.6);font-size:clamp(1.5rem,4.4vw,3.9rem)}
+.overlay .tag{color:#3b2a2c;text-shadow:none}
+@media (max-width:700px){.overlay{width:56%;padding-left:5%}.overlay .big{font-size:clamp(1.3rem,6.4vw,2.2rem)}}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Sections">
+  <div class="wrap">
+    <a class="brand" href="#top">GEC 4000</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#professor">Professor</a></li>
+      <li><a href="#start">Start here</a></li>
+      <li><a href="#roadmap">Roadmap</a></li>
+      <li><a href="#modules">Modules</a></li>
+      <li><a href="#grading">Grading</a></li>
+      <li><a href="#policies">Policies</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#readings">Readings</a></li>
+      <li><a href="#further">Further reading</a></li>
+      <li><a href="#consultation">Consultation</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero banner" id="top">
+  <div class="stage">
+    <picture>
+      <source media="(max-width:700px)" srcset="assets/hero-sm.jpg">
+      <img class="bannerimg" src="assets/hero.jpg" width="2000" height="667" alt="Filipino college students around a table with laptops, tablets and a camera, listening to a classmate present. Behind them a glowing world map links continents, with icons for chat, email, video and images, and a wall of screens showing creative work.">
+    </picture>
+    <div class="overlay" aria-hidden="true">
+      <p class="code">GEC 4000</p>
+      <p class="big">Purposive Communication</p>
+      <p class="tag">Writing, speaking and presenting with purpose</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="titleblock">
+      <p class="course"><b>GEC 4000</b> &nbsp;3 units &nbsp;|&nbsp; 2nd Semester, AY 2026–2027</p>
+      <h1 class="ttl">Purposive Communication</h1>
+      <p class="lede">Class site for students taking GEC 4000 at the University of Perpetual Help System DALTA, Molino Campus. Everything you need for the semester is here: what the course covers, the 18-week roadmap, the weekly modules and slides, your tasks, and how you are graded.</p>
+    </div>
+    <div class="btns">
+      <a class="btn solid" href="#start">Start here</a>
+      <a class="btn ghost" href="#roadmap">See the 18 weeks</a>
+      <a class="btn ghost" href="#modules">Go to the modules</a>
+    </div>
+  </div>
+</header>
+
+<div class="facts">
+  <dl class="wrap">
+    <div><dt>Course</dt><dd>GEC 4000 · 3 units<br>No prerequisite</dd></div>
+    <div><dt>Semester</dt><dd>2nd Semester, AY 2026–2027<br>18 weeks, 3 hours a week</dd></div>
+    <div><dt>Section</dt><dd>6407-AY226<br>Thursdays and Fridays, 8:00–9:30 AM</dd></div>
+    <div><dt>Major exams</dt><dd>Prelim, Week 6<br>Midterm, Week 12 · Final, Week 18</dd></div>
+  </dl>
+</div>
+
+<aside class="notice" aria-label="Important note on deadlines"><div class="wrap">
+  <strong>This website is the official reference for dates.</strong>
+  <span>If a date or deadline in a module, a slide deck, or any other file differs from what is shown here, follow this website.</span>
+</div></aside>
+
+<main>
+<!-- ============ ABOUT ============ -->
+<section id="about"><div class="wrap">
+  <div class="head">
+    <h2>About the course</h2>
+    <p>Purposive Communication is about writing, speaking and presenting to different audiences for different purposes. Every message you make should have a clear purpose, a known audience and a form that fits both.</p>
+  </div>
+  <div class="about">
+    <div class="prose">
+      <p>You start with how communication works: language and speech communities, verbal and non-verbal codes, models of communication, and the ethics that responsible communicators follow online and offline. Then you look at how globalization, World Englishes and Philippine English, and the registers of language shape what we say to local and global audiences.</p>
+      <p>In the middle of the semester you learn to read and build messages critically: inclusive and culturally appropriate language and images, multimodal texts and advertisements, Grice's maxims and visual design, writing for different purposes, and persuasive speaking without fallacies.</p>
+      <p>The last term puts it all to work: memos and business letters, creative briefs and pitches, summaries and citations, a research-based essay, and an advocacy campaign plan for a real community. Every module ends with an individual written task scored out of 50 points.</p>
+    </div>
+    <div class="aside">
+      <h3>Why it matters in your field</h3>
+      <p>Architects and game designers spend much of their working lives explaining ideas: to clients, to teams, to the public who will use what they build. Clear briefs, honest presentations and inclusive visuals are part of good design, not extras to it.</p>
+      <h3>Where the course sits</h3>
+      <p>GEC 4000 is a general education course required by CHED Memorandum Order No. 20, s. 2013. It is open to students from every degree program and has no prerequisite.</p>
+      <h3>What you will produce</h3>
+      <ul>
+        <li>A language biography and an interview report</li>
+        <li>An advertisement analysis and an infographic</li>
+        <li>A persuasive speech manuscript with speaker notes</li>
+        <li>A memo, a business letter and a creative brief</li>
+        <li>A research-based essay with APA citations</li>
+        <li>An advocacy campaign plan with a script or storyboard</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 class="sub">How the semester is built</h3>
+  <p class="subp">The course moves through three terms, each ending in a major examination. You go from how communication works, to how messages persuade, to communicating in real workplaces and communities.</p>
+  <div class="levels">
+    <article class="level"><span class="lv">Prelim · Weeks 1–6</span><h3>Foundations of communication</h3><p>Language and communication, models and ethics, globalization, and the varieties and registers of English.</p></article>
+    <article class="level"><span class="lv">Midterm · Weeks 7–12</span><h3>Messages, media and persuasion</h3><p>Inclusive language and images, multimodal texts, Grice's maxims and visual design, writing for purpose, and persuasive speaking.</p></article>
+    <article class="level"><span class="lv">Finals · Weeks 13–18</span><h3>At work, in school and in the community</h3><p>Workplace documents, creative briefs, academic writing and citation, the research-based essay, and advocacy campaigns.</p></article>
+  </div>
+  <ol class="chain" aria-label="Course progression">
+    <li>Language</li><li>Ethics</li><li>Globalization</li><li>Englishes</li><li>Inclusion</li><li>Multimodal texts</li><li>Maxims</li><li>Persuasion</li><li>Workplace</li><li>Creative brief</li><li>Research</li><li>Advocacy</li>
+  </ol>
+
+  <h3 class="sub">How it is taught</h3>
+  <p class="subp">Each week has a lecture deck, a module to read and a class session. All activities and assessed tasks are individual.</p>
+  <ul class="chips">
+    <li>Module PDFs for every week</li><li>Lecture decks</li><li>Class discussion</li><li>Case analysis</li><li>Ad and media analysis</li><li>Impromptu speaking practice</li><li>Writing workshops</li><li>Module quizzes on Google Forms</li><li>Individual written tasks</li><li>Digital portfolio</li>
+  </ul>
+
+  <h3 class="sub" id="outcomes">Course outcomes</h3>
+  <p class="subp">By the end of the course, you should be able to do the following, as stated in the course syllabus.</p>
+  <ol class="clos">
+    <li><span class="n">CO 1</span><div><b>Nature and ethics of communication</b><span>Describe the nature, elements, processes, and functions of verbal and non-verbal communication in various and multicultural contexts, and communicate with integrity in line with the ethics of communication and the institution&#x27;s philosophy, vision, and mission.</span></div></li>
+    <li><span class="n">CO 2</span><div><b>Culture and globalization</b><span>Explain how cultural and global issues affect communication, and show cultural and intercultural awareness and sensitivity when communicating ideas to local and global audiences.</span></div></li>
+    <li><span class="n">CO 3</span><div><b>Appropriate language</b><span>Determine and use culturally appropriate and gender-fair terms, expressions, and images, and the varieties and registers of spoken and written English suited to the audience, purpose, and context.</span></div></li>
+    <li><span class="n">CO 4</span><div><b>Multimodal texts</b><span>Evaluate multimodal texts critically to enhance receptive skills (listening, reading, and viewing), and convey ideas through written, oral, visual, and web-based texts for informative, persuasive, and argumentative purposes.</span></div></li>
+    <li><span class="n">CO 5</span><div><b>Workplace and academic texts</b><span>Produce workplace and academic texts—correspondence, creative briefs, summaries, a documented research-based essay, and an advocacy campaign plan—that follow the principles of academic text structure, proper citation, and the responsible use of digital and AI tools.</span></div></li>
+  </ol>
+</div></section>
+
+<!-- ============ PROFESSOR ============ -->
+<section id="professor"><div class="wrap">
+  <div class="head">
+    <h2>Your professor</h2>
+  </div>
+  <div class="prof">
+    <figure class="portrait"><img src="assets/professor.jpg" width="720" height="900" alt="Portrait of Carlo S. Villalona, LPT, PhD"></figure>
+    <div class="bio">
+      <h3 class="nm">Carlo S. Villalona, LPT, PhD</h3>
+      <p class="role">Instructor, GEC 4000 · Associate Professor, College of Arts, Sciences and Education</p>
+      <p>An applied linguist and academic leader with more than 20 years of experience across higher education and international K–12 schooling, in the Philippines and overseas. His work has moved between the classroom and academic leadership: university teaching and curriculum coordination, curriculum and instruction, and senior school leadership, including service as a deputy headmaster and as head of an International Baccalaureate school.</p>
+      <p>Language has been at the centre of that work. He holds a PhD in Applied Linguistics, has spent his career teaching English and training teachers of English, and teaches in the College of Arts, Sciences and Education at UPHSD Molino and in the Graduate School. Clear, purposeful communication has run through all of it, from the classroom to curriculum and accreditation work. He also prepares international learners for IELTS, TOEFL iBT, and the Digital SAT.</p>
+      <div class="creds">
+        <div><h4>Education</h4><ul>
+          <li>PhD in Applied Linguistics</li>
+          <li>MAEd in English Language and Literature Teaching</li>
+          <li>BSEd in English, cum laude</li>
+        </ul></div>
+        <div><h4>Areas of practice</h4><ul>
+          <li>Language education and applied linguistics</li>
+          <li>English proficiency test preparation</li>
+          <li>Curriculum design and academic quality assurance</li>
+          <li>Accreditation and program documentation</li>
+          <li>School and higher-education leadership</li>
+        </ul></div>
+        <div><h4>Certifications</h4><ul>
+          <li>TESOL/TEFL Trainer</li>
+          <li>Diploma in TESOL</li>
+          <li>Highfield Level 4 Education and Training</li>
+          <li>Co-Active Coaching</li>
+        </ul></div>
+        <div><h4>Contact</h4><ul>
+          <li>carlo.villalon@perpetualdalta.edu.ph<span>Official course communication goes through this address and MS Teams.</span></li>
+        </ul></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============ START ============ -->
+<section id="start"><div class="wrap">
+  <div class="head">
+    <h2>Start here</h2>
+    <p>Read the course overview first. It gives you the whole semester at a glance. Everything else is listed in the order you will need it.</p>
+  </div>
+  <div class="start">
+    <a class="doc first" href="https://docs.google.com/document/d/1nUrmszbtvI_XmgyuiLQOCgKbNXImzlHK5Ks1LSBzPhc/view" target="_blank" rel="noopener">
+      <span class="n">Read this first</span>
+      <h3>Course Syllabus Overview</h3>
+      <p>What the course is about, what you will be able to do by the end, the 18-week schedule, how you are graded and the class policies.</p>
+      <span class="go">Open the overview</span>
+    </a>
+    <a class="doc" href="https://docs.google.com/document/d/1aS6lTFtrMdXrmQaXEL_tc0LPz5410Lhesmz-RhyLkVg/view" target="_blank" rel="noopener">
+      <h3>Full course syllabus</h3>
+      <p>The syllabus with the learning outcomes, activities, and assessments for every week.</p>
+      <span class="go">Open the syllabus</span>
+    </a>
+    <a class="doc" href="#modules">
+      <h3>Weekly modules</h3>
+      <p>Fifteen modules, one for each teaching week. Read the module and its slides before class.</p>
+      <span class="go">Go to the modules</span>
+    </a>
+    <a class="doc" href="https://drive.google.com/drive/folders/1wbJZ2B1_h4KBiYSpMMDtbrEkM9HFDqDr" target="_blank" rel="noopener">
+      <h3>Class slides</h3>
+      <p>Every lecture deck, sorted into Prelim, Midterm and Final folders.</p>
+      <span class="go">Open the slides folder</span>
+    </a>
+    <div class="doc">
+      <h3>Attendance tracker</h3>
+      <p>Open the sheet each week, find your row and tick the box for that week to mark yourself present. Fill in the working email address you actually check. Tick only your own row.</p>
+      <span class="go2"><a href="https://docs.google.com/spreadsheets/d/1-pOB07VIWJGfCR8tVnj3eB9hUChookR2E7Imjn3U4NY/edit?usp=sharing" target="_blank" rel="noopener">Section 6407 · Thu–Fri 8:00–9:30 AM</a></span>
+    </div>
+    <div class="doc">
+      <h3>Submission tracker</h3>
+      <p>Every task, quiz and exam for each term, marked Pending, In Progress or Submitted. View only: check your row to make sure nothing is missing.</p>
+      <span class="go2"><a href="https://docs.google.com/spreadsheets/d/1lDF4nPcUv1QxHeJJULZyvrDX_eBKsYVyKAMDNtPeSC8/view?usp=sharing" target="_blank" rel="noopener">Section 6407 · Thu–Fri 8:00–9:30 AM</a></span>
+    </div>
+    <a class="doc" href="scores.html">
+      <h3>My Scores</h3>
+      <p>See your own scores, your professor's feedback, your running term grade and your projected semester grade. You need your student number and your private access code.</p>
+      <span class="go">Check my scores</span>
+    </a>
+    <a class="doc" href="#consultation">
+      <h3>Questions?</h3>
+      <p>Message your professor on MS Teams, or come by during on-campus consultation hours.</p>
+      <span class="go">See consultation hours</span>
+    </a>
+  </div>
+</div></section>
+
+<!-- ============ ROADMAP ============ -->
+<section id="roadmap"><div class="wrap">
+  <div class="head">
+    <h2>The 18-week roadmap</h2>
+    <p>Each teaching week has its module and one individual written task you hand in. Weeks 6, 12, and 18 are for the major examinations.</p>
+  </div>
+  <div class="roadmap">
+    <article class="term"><header><span class="wk">Weeks 1–6</span><h3>Prelim · Foundations of communication</h3></header>
+      <div class="wkslot"><span class="w">Week 1 · Module 1</span>Course Orientation and Outcome-Based Education<span class="out">You hand in: Reflective Journal – My Communication Goals (250–300 words)</span></div>
+      <div class="wkslot"><span class="w">Week 2 · Module 2</span>Introduction to Language Use and the Nature of Communication<span class="out">You hand in: Language Biography (250–300 words)</span></div>
+      <div class="wkslot"><span class="w">Week 3 · Module 3</span>Communication Processes, Principles, and Ethics<span class="out">You hand in: Communication Breakdown Analysis (250–300 words)</span></div>
+      <div class="wkslot"><span class="w">Week 4 · Module 4</span>Communication and Globalization<span class="out">You hand in: Reaction Paper – Communication in a Globalized World (250–300 words)</span></div>
+      <div class="wkslot"><span class="w">Week 5 · Module 5</span>Varieties and Registers of Spoken and Written Language<span class="out">You hand in: Interview Report – Englishes Around Me (250–300 words)</span></div>
+      <div class="wkslot ex"><span class="w">Week 6</span><b>Prelim Examination</b><span class="out" style="color:#f1d9d6">Written exam (80 multiple-choice items and one essay) · portfolio upload</span></div>
+    </article>
+    <article class="term"><header><span class="wk">Weeks 7–12</span><h3>Midterm · Messages, media and persuasion</h3></header>
+      <div class="wkslot"><span class="w">Week 7 · Module 7</span>Gender-Sensitive and Culturally Appropriate Language<span class="out">You hand in: Language and Image Audit (250–300 words)</span></div>
+      <div class="wkslot"><span class="w">Week 8 · Module 8</span>Evaluating Multimodal Texts<span class="out">You hand in: Advertisement Analysis Paper (300–350 words)</span></div>
+      <div class="wkslot"><span class="w">Week 9 · Module 9</span>Maxims of Communication and Communication Aids<span class="out">You hand in: Infographic with Design Rationale (200–250 (rationale) words)</span></div>
+      <div class="wkslot"><span class="w">Week 10 · Module 10</span>Communication for Various Purposes<span class="out">You hand in: One Topic, Three Purposes (3 × 100–120 words)</span></div>
+      <div class="wkslot"><span class="w">Week 11 · Module 11</span>Public Speaking and Persuasive Speaking<span class="out">You hand in: Persuasive Speech Manuscript with Speaker Notes (400–450 words)</span></div>
+      <div class="wkslot ex"><span class="w">Week 12</span><b>Midterm Examination</b><span class="out" style="color:#f1d9d6">Written exam (80 multiple-choice items and one essay) · portfolio upload</span></div>
+    </article>
+    <article class="term"><header><span class="wk">Weeks 13–18</span><h3>Finals · Communicating at work, in school and in the community</h3></header>
+      <div class="wkslot"><span class="w">Week 13 · Module 13</span>Communication for Work Purposes<span class="out">You hand in: Workplace Correspondence Set (memo 150–200; letter 200–250 words)</span></div>
+      <div class="wkslot"><span class="w">Week 14 · Module 14</span>Professional Communication in the Creative Industries<span class="out">You hand in: Creative Brief (300–350 words)</span></div>
+      <div class="wkslot"><span class="w">Week 15 · Module 15</span>Communication for Academic Purposes<span class="out">You hand in: Summary and Paraphrase with APA Citations (250–300 words)</span></div>
+      <div class="wkslot"><span class="w">Week 16 · Module 16</span>Writing the Research-Based Essay<span class="out">You hand in: Research-Based Essay (600–800 words)</span></div>
+      <div class="wkslot"><span class="w">Week 17 · Module 17</span>Advocacy Communication and Campaign Planning<span class="out">You hand in: Advocacy Campaign Plan with Script or Storyboard (500–600 words)</span></div>
+      <div class="wkslot ex"><span class="w">Week 18</span><b>Final Examination</b><span class="out" style="color:#f1d9d6">Written exam (80 multiple-choice items and one essay) · portfolio upload</span></div>
+    </article>
+  </div>
+</div></section>
+
+<!-- ============ MODULES ============ -->
+<section id="modules"><div class="wrap">
+  <div class="head">
+    <h2>Weekly modules</h2>
+    <p>Each module has its PDF, its slides, a quiz where there is one, and its own submission folder. Read the module and the slides before class.</p>
+  </div>
+  <div class="howsub">
+    <h3>How to submit your weekly task</h3>
+    <ol>
+      <li>Click <b>Task</b> next to the module to see the steps, how the task is scored and the deadline. Write the task on your own and save it as a <b>PDF</b>. Every task is individual work.</li>
+      <li>Name the file exactly as shown under the module, using your own surname and first name. For example, Juan San Pedro submitting the Module 7 task names her file <code>GEC4000_M07_LanguageAndImageAudit_SanPedro_Juan.pdf</code></li>
+      <li>Write your surname and first name with no spaces. A two-word surname is joined, so San Pedro becomes <code>SanPedro</code>. Use underscores ( _ ) only where the pattern shows them.</li>
+      <li>Click <b>Submit task</b> next to the module and upload your file into that folder. Upload only your own file, and don't open, rename or delete anyone else's.</li>
+      <li>If you used any AI tool, add one line at the end of your work saying which tool you used and how.</li>
+    </ol>
+  </div>
+  <div class="mods">
+    <div class="wkrow">Prelim · Foundations of communication · Weeks 1–6</div>
+    <div class="mod wl" id="m-01"><span class="no">01</span><span class="t">Course Orientation and Outcome-Based Education<span class="s">Week 1</span><span class="tk">Task: <b>Reflective Journal – My Communication Goals</b> (250–300 words, individual)</span><span class="fn">Name your file: <code>GEC4000_M01_ReflectiveJournal_Surname_FirstName</code></span></span><span class="lk"><a class="open" href="https://docs.google.com/presentation/d/16-5whdGKL_XfFDMJyvpafwqnF3qTMRzPD2HQTQNBXsw/view" target="_blank" rel="noopener">Orientation slides</a><a class="open" href="https://drive.google.com/file/d/1XxL6Aaa-P6I88NeGxCupgdtO9LqPWShk/view" target="_blank" rel="noopener">Open module (PDF)</a><span class="act"><span class="due">Due Friday, 18 December 2026</span><a class="open task" href="tasks.html#t-m01">Task</a><a class="open sbm" href="https://drive.google.com/drive/folders/1TKWaKmU-xttpw6_PyxSoeCUY6HcMkSoy" target="_blank" rel="noopener">Submit task</a></span></span></div>
+    <div class="mod wl" id="m-02"><span class="no">02</span><span class="t">Introduction to Language Use and the Nature of Communication<span class="s">Week 2</span><span class="tk">Task: <b>Language Biography</b> (250–300 words, individual)</span><span class="fn">Name your file: <code>GEC4000_M02_LanguageBiography_Surname_FirstName</code></span></span><span class="lk"><a class="open" href="https://docs.google.com/presentation/d/11Nthq1YdgF_3Beq3Qh7BBJ2lnPQN1f_5WWaLYQHvi1w/view" target="_blank" rel="noopener">Slides</a><a class="open" href="https://drive.google.com/file/d/1KU195FQDzvSD5aCx30Hb0DCVeYZhTbyw/view" target="_blank" rel="noopener">Open module (PDF)</a><span class="act"><span class="due">Due Friday, 8 January 2027</span><a class="open task" href="tasks.html#t-m02">Task</a><a class="open sbm" href="https://drive.google.com/drive/folders/1ZXJoeA7vv2PVI_Fm7lEApOuq5RgBVe9z" target="_blank" rel="noopener">Submit task</a></span></span></div>
+    <div class="mod wl" id="m-03"><span class="no">03</span><span class="t">Communication Processes, Principles, and Ethics<span class="s">Week 3</span><span class="tk">Task: <b>Communication Breakdown Analysis</b> (250–300 words, individual)</span><span class="fn">Name your file: <code>GEC4000_M03_CommunicationBreakdownAnalysis_Surname_FirstName</code></span></span><span class="lk"><a class="open" href="https://docs.google.com/presentation/d/132ep5e93AvGiylThTo_7ZCMDUqDo50UM42iZunpTBks/view" target="_blank" rel="noopener">Slides</a><a class="open" href="https://drive.google.com/file/d/1zSSfq16Y_-Jx-L7W2ThSUi1bF2SUzmsz/view" target="_blank" rel="noopener">Open module (PDF)</a><a class="open alt" href="#r-m03">Further reading</a><span class="act"><span class="due">Due Friday, 8 January 2027</span><a class="open task" href="tasks.html#t-m03">Task</a><a class="open sbm" href="https://drive.google.com/drive/folders/1wufVrghvfgtkyhf0gKcS7eu0057v-u55" target="_blank" rel="noopener">Submit task</a></span></span></div>
+    <div class="mod wl" id="m-04"><span class="no">04</span><span class="t">Communication and Globalization<span class="s">Week 4</span><span class="tk">Task: <b>Reaction Paper – Communication in a Globalized World</b> (250–300 words, individual)</span><span class="fn">Name your file: <code>GEC4000_M04_ReactionPaper_Surname_FirstName</code></span></span><span class="lk"><a class="open" href="https://docs.google.com/presentation/d/1eH3Xf6qi8f4vDitcYQGX6jTSWOrfWB6moFhFlETiCMU/view" target="_blank" rel="noopener">Slides</a><a class="open" href="https://drive.google.com/file/d/1R1U-N4j5oEX5XL1CYoxuYuklnkm5Tb48/view" target="_blank" rel="noopener">Open module (PDF)</a><a class="open alt" href="#r-m04">Further reading</a><span class="act"><a class="open task" href="tasks.html#t-m04">Task</a><a class="open sbm" href="https://drive.google.com/drive/folders/1dgBKyR3izukRuORE_-bXCM7oxXlQ4eVf" target="_blank" rel="noopener">Submit task</a></span></span></div>
+    <div class="mod wl" id="m-05"><span class="no">05</span><span class="t">Varieties and Registers of Spoken and Written Language<span class="s">Week 5</span><span class="tk">Task: <b>Interview Report – Englishes Around Me</b> (250–300 words, individual)</span><span class="fn">Name your file: <code>GEC4000_M05_InterviewReport_Surname_FirstName</code></span></span><span class="lk"><a class="open" href="https://docs.google.com/presentation/d/1df9lVkJHQGt63hoHcr3OC23ww4pudfJhenrbxYhGBY4/view" target="_blank" rel="noopener">Slides</a><a class="open" href="https://drive.google.com/file/d/1QqTVdh_ZUcRi3hLidVCIjhuWiWpDmWgt/view" target="_blank" rel="noopener">Open module (PDF)</a><a class="open alt" href="#r-m05">Further reading</a><span class="act"><a class="open task" href="tasks.html#t-m05">Task</a><a class="open sbm" href="https://drive.google.com/drive/folders/1MYw6F-YcQFITaHjyczDA7AKUupciP1ca" target="_blank" rel="noopener">Submit task</a></span></span></div>
+    <div class="wkrow">Midterm · Messages, media and persuasion · Weeks 7–12</div>
+    <div class="mod wl" id="m-07"><span class="no">07</span><span class="t">Gender-Sensitive and Culturally Appropriate Language<span class="s">Week 7</span><span class="tk">Task: <b>Language and Image Audit</b> (250–300 words, individual)</span><span class="fn">Name your file: <code>GEC4000_M07_LanguageAndImageAudit_Surname_FirstName</code></span></span><span class="lk"><a class="open" href="https://docs.google.com/presentation/d/19jTjuIbclqqFYaCrUzp__2pHGZb-WCIWdxHfRBt58Vo/view" target="_blank" rel="noopener">Slides</a><a class="open" href="https://drive.google.com/file/d/1-JY0MLTts0fCbXHWZjHUm3donwYm0qnI/view" target="_blank" rel="noopener">Open module (PDF)</a><a class="open alt" href="#r-m07">Further reading</a><span class="act"><a class="open task" href="tasks.html#t-m07">Task</a><a class="open sbm" href="https://drive.google.com/drive/folders/1Fu5SiqgdrqLcW_in5gJtJDkYt5PMT-cG" target="_blank" rel="noopener">Submit task</a></span></span></div>
+    <div class="mod wl" id="m-08"><span class="no">08</span><span class="t">Evaluating Multimodal Texts<span class="s">Week 8</span><span class="tk">Task: <b>Advertisement Analysis Paper</b> (300–350 words, individual)</span><span class="fn">Name your file: <code>GEC4000_M08_AdvertisementAnalysisPaper_Surname_FirstName</code></span></span><span class="lk"><a class="open" href="https://docs.google.com/presentation/d/1IUnyellYxBgHzNrOUdxRSzVgxovtN3lmB8SAk9WcvYo/view" target="_blank" rel="noopener">Slides</a><a class="open" href="https://drive.google.com/file/d/1DN1vPTlxDVkSBCFYmJFOldeCTKTmygvD/view" target="_blank" rel="noopener">Open module (PDF)</a><span class="act"><a class="open task" href="tasks.html#t-m08">Task</a><a class="open sbm" href="https://drive.google.com/drive/folders/161FcAS_GVDyfWaba01gqOVdvV2Twl0Fn" target="_blank" rel="noopener">Submit task</a></span></span></div>
+    <div class="mod wl" id="m-09"><span class="no">09</span><span class="t">Maxims of Communication and Communication Aids<span class="s">Week 9</span><span class="tk">Task: <b>Infographic with Design Rationale</b> (200–250 (rationale) words, individual)</span><span class="fn">Name your file: <code>GEC4000_M09_Infographic_Surname_FirstName</code></span></span><span class="lk"><a class="open" href="https://docs.google.com/presentation/d/1UECQf_CS1zR5BCik_kGmhpPLiyWRQxd3CT804Gwu8LI/view" target="_blank" rel="noopener">Slides</a><a class="open" href="https://drive.google.com/file/d/1qg7YIGnmp1p5hO5vxWnPemwC4nPuk4v3/view" target="_blank" rel="noopener">Open module (PDF)</a><a class="open alt" href="#r-m09">Further reading</a><span class="act"><a class="open task" href="tasks.html#t-m09">Task</a><a class="open sbm" href="https://drive.google.com/drive/folders/1UbN3jhCPPdEKMWN9ZBxMddKvldtgGjtT" target="_blank" rel="noopener">Submit task</a></span></span></div>
+    <div class="mod wl" id="m-10"><span class="no">10</span><span class="t">Communication for Various Purposes<span class="s">Week 10</span><span class="tk">Task: <b>One Topic, Three Purposes</b> (3 × 100–120 words, individual)</span><span class="fn">Name your file: <code>GEC4000_M10_OneTopicThreePurposes_Surname_FirstName</code></span></span><span class="lk"><a class="open" href="https://docs.google.com/presentation/d/1XE24gY5Cz9ud8YLvzerPJzpjsE7XxiqBjmfyY3UEHTk/view" target="_blank" rel="noopener">Slides</a><a class="open" href="https://drive.google.com/file/d/1WHwJL3DfisPDzwKUZ95ewJG1cHXO-y3M/view" target="_blank" rel="noopener">Open module (PDF)</a><span class="act"><a class="open task" href="tasks.html#t-m10">Task</a><a class="open sbm" href="https://drive.google.com/drive/folders/1EwJOVs1lm0OQopy8A6OwYMKVLYO0dOq_" target="_blank" rel="noopener">Submit task</a></span></span></div>
+    <div class="mod wl" id="m-11"><span class="no">11</span><span class="t">Public Speaking and Persuasive Speaking<span class="s">Week 11</span><span class="tk">Task: <b>Persuasive Speech Manuscript with Speaker Notes</b> (400–450 words, individual)</span><span class="fn">Name your file: <code>GEC4000_M11_PersuasiveSpeechManuscript_Surname_FirstName</code></span></span><span class="lk"><a class="open" href="https://docs.google.com/presentation/d/1xTgjwelVr2f2rbtheHAL4y7o96FTUXoFNDYBt3zhHmE/view" target="_blank" rel="noopener">Slides</a><a class="open" href="https://drive.google.com/file/d/13c0pM6d2BbQu05Nl_c8TTSlsA3d__iZS/view" target="_blank" rel="noopener">Open module (PDF)</a><span class="act"><a class="open task" href="tasks.html#t-m11">Task</a><a class="open sbm" href="https://drive.google.com/drive/folders/1d7hgywpKoQwRT-_99QN4JvgFzs58qR35" target="_blank" rel="noopener">Submit task</a></span></span></div>
+    <div class="wkrow">Finals · Communicating at work, in school and in the community · Weeks 13–18</div>
+    <div class="mod wl" id="m-13"><span class="no">13</span><span class="t">Communication for Work Purposes<span class="s">Week 13</span><span class="tk">Task: <b>Workplace Correspondence Set</b> (memo 150–200; letter 200–250 words, individual)</span><span class="fn">Name your file: <code>GEC4000_M13_WorkplaceCorrespondenceSet_Surname_FirstName</code></span></span><span class="lk"><a class="open" href="https://docs.google.com/presentation/d/18OlFFb04yYSRpx1sb_EZVKKUT0IEJ5B52ekJNXbJzMc/view" target="_blank" rel="noopener">Slides</a><a class="open" href="https://drive.google.com/file/d/158E45y0PrEQ0lWHFZsbFFIaKnpm1wISQ/view" target="_blank" rel="noopener">Open module (PDF)</a><a class="open alt" href="#r-m13">Further reading</a><span class="act"><a class="open task" href="tasks.html#t-m13">Task</a><a class="open sbm" href="https://drive.google.com/drive/folders/1-uey-11fsHLIwd4WXN1wf_tvB29MMbMd" target="_blank" rel="noopener">Submit task</a></span></span></div>
+    <div class="mod wl" id="m-14"><span class="no">14</span><span class="t">Professional Communication in the Creative Industries<span class="s">Week 14</span><span class="tk">Task: <b>Creative Brief</b> (300–350 words, individual)</span><span class="fn">Name your file: <code>GEC4000_M14_CreativeBrief_Surname_FirstName</code></span></span><span class="lk"><a class="open" href="https://docs.google.com/presentation/d/1vKmrvRJmQa81dmmO9PMjI71SGI7WS9SNVrCSD6r6gf4/view" target="_blank" rel="noopener">Slides</a><a class="open" href="https://drive.google.com/file/d/14F3-jaAJazFmd5JPabUueRK157Lo1WZ_/view" target="_blank" rel="noopener">Open module (PDF)</a><a class="open alt" href="#r-m14">Further reading</a><span class="act"><a class="open task" href="tasks.html#t-m14">Task</a><a class="open sbm" href="https://drive.google.com/drive/folders/1YvZUVw-zXiztnuq-_eBtS_o_ZOhBJ6sG" target="_blank" rel="noopener">Submit task</a></span></span></div>
+    <div class="mod wl" id="m-15"><span class="no">15</span><span class="t">Communication for Academic Purposes<span class="s">Week 15</span><span class="tk">Task: <b>Summary and Paraphrase with APA Citations</b> (250–300 words, individual)</span><span class="fn">Name your file: <code>GEC4000_M15_SummaryAndParaphrase_Surname_FirstName</code></span></span><span class="lk"><a class="open" href="https://docs.google.com/presentation/d/1xVoWqiXJm1_eFW1kHb9iMIKJ9L_3-CcVGod9ZV4dqOA/view" target="_blank" rel="noopener">Slides</a><a class="open" href="https://drive.google.com/file/d/17dnEkmTLVp66by4Y797WBJ9HFW33U8HH/view" target="_blank" rel="noopener">Open module (PDF)</a><span class="act"><a class="open task" href="tasks.html#t-m15">Task</a><a class="open sbm" href="https://drive.google.com/drive/folders/1AYyAcrKCJLT-zeZuAJAlusxtUxJFwcyK" target="_blank" rel="noopener">Submit task</a></span></span></div>
+    <div class="mod wl" id="m-16"><span class="no">16</span><span class="t">Writing the Research-Based Essay<span class="s">Week 16</span><span class="tk">Task: <b>Research-Based Essay</b> (600–800 words, individual)</span><span class="fn">Name your file: <code>GEC4000_M16_ResearchbasedEssay_Surname_FirstName</code></span></span><span class="lk"><a class="open" href="https://docs.google.com/presentation/d/1nHfUN9ryNd3OQWcelVwWY9HBiWCESSpnQvZh1NlkqXA/view" target="_blank" rel="noopener">Slides</a><a class="open" href="https://drive.google.com/file/d/1B72gVgUGgbXjFaRS8_Tzr2-84Zfeb5Lz/view" target="_blank" rel="noopener">Open module (PDF)</a><span class="act"><a class="open task" href="tasks.html#t-m16">Task</a><a class="open sbm" href="https://drive.google.com/drive/folders/1dwVAgr2mmidk7lzCfnMEcnjgwlie0EoA" target="_blank" rel="noopener">Submit task</a></span></span></div>
+    <div class="mod wl" id="m-17"><span class="no">17</span><span class="t">Advocacy Communication and Campaign Planning<span class="s">Week 17</span><span class="tk">Task: <b>Advocacy Campaign Plan with Script or Storyboard</b> (500–600 words, individual)</span><span class="fn">Name your file: <code>GEC4000_M17_AdvocacyCampaignPlan_Surname_FirstName</code></span></span><span class="lk"><a class="open" href="https://docs.google.com/presentation/d/1j-B_xaxPSV9oq8xR5e07u8SZ9Nhc3vO_Yx1eA_tLNLw/view" target="_blank" rel="noopener">Slides</a><a class="open" href="https://drive.google.com/file/d/1oZXaatO1Yu4u1mQft_qeacBUN8iFyqT6/view" target="_blank" rel="noopener">Open module (PDF)</a><span class="act"><a class="open task" href="tasks.html#t-m17">Task</a><a class="open sbm" href="https://drive.google.com/drive/folders/1ZLyM7bjbuf_rJzJXIYwkIcA9OSaA9bcH" target="_blank" rel="noopener">Submit task</a></span></span></div>
+  </div>
+  <p class="note"><b>Module quizzes</b> open on Google Forms. Each quiz link is posted in your Teams class group and added here when the quiz opens.</p>
+  <p class="note"><b>Can't open a file or submit?</b> Uploading to Google Drive needs a Google account, such as your personal Gmail. If Drive says "Request access", check that you are signed in to a Google account and try again. If it still doesn't open, send a message on MS Teams.</p>
+</div></section>
+
+<!-- ============ GRADING ============ -->
+<section id="grading"><div class="wrap">
+  <div class="head">
+    <h2>How your grade is built</h2>
+    <p>You receive a grade for each term: Prelim, Midterm, and Final. Each term grade is built the same way.</p>
+  </div>
+  <div class="bars">
+    <div class="bar big"><span class="nm">Class standing<small>The three parts below make up this 70%</small></span><span class="track"><i style="width:70%"></i></span><span class="v">70%</span></div>
+    <div class="bar"><span class="nm">Performance-based assessments<small>Written tasks, performance tasks, research work</small></span><span class="track"><i style="width:50%"></i></span><span class="v">50%</span></div>
+    <div class="bar"><span class="nm">Recitation, participation, seatwork</span><span class="track"><i style="width:30%"></i></span><span class="v">30%</span></div>
+    <div class="bar"><span class="nm">Attendance and assignments</span><span class="track"><i style="width:20%"></i></span><span class="v">20%</span></div>
+    <div class="bar big"><span class="nm">Major examination<small>Prelim, Midterm, or Final Term Examination</small></span><span class="track"><i style="width:30%"></i></span><span class="v">30%</span></div>
+  </div>
+  <div class="gradegrid" style="margin-top:16px">
+    <div class="sheet">
+      <h3>Term grade</h3>
+      <p class="formula">Class standing (70%) + Major exam (30%)</p>
+      <p style="margin:0;font-size:16.5px">Within class standing, performance-based assessments count for half, recitation and seatwork for 30%, and attendance and assignments for 20%.</p>
+    </div>
+    <div class="sheet">
+      <h3>Final grade</h3>
+      <p class="formula">(Prelim + Midterm + Final) ÷ 3</p>
+      <p style="margin:0;font-size:16.5px">The three term grades count equally. The minimum passing grade is <b>75%</b>, or its equivalent of <b>3.0</b>.</p>
+    </div>
+  </div>
+  <p class="note"><b>Check your own progress any time</b> on the <a href="scores.html">My Scores</a> page. It shows each score and its feedback, your running term grade and your projected semester grade, computed with the weights above. Your professor sends you a private access code on MS Teams.</p>
+</div></section>
+
+<!-- ============ POLICIES ============ -->
+<section id="policies"><div class="wrap">
+  <div class="head">
+    <h2>Course policies</h2>
+    <p>The class policies from the course syllabus, in brief. Module 1 and the syllabus have the full text.</p>
+  </div>
+  <div class="pols">
+    <div class="pol"><h3>Attendance</h3><p>Attend the synchronous classes regularly and on time. Absences for a valid reason, such as sickness or a death in the family, may be excused with the Dean's approval. Bring an excuse letter signed by your parent or guardian, with a medical certificate or other supporting documents.</p></div>
+    <div class="pol"><h3>Tasks and deadlines</h3><p>Submit every task, project and requirement on time. All tasks in this course are individual work. Deadlines are on the <a href="tasks.html">Module tasks</a> page, or posted in your Teams class group.</p></div>
+    <div class="pol"><h3>Quizzes and examinations</h3><p>Take all online quizzes and examinations. A special quiz or examination is allowed only for an approved, valid reason, and must be taken once access is given.</p></div>
+    <div class="pol"><h3>Honest work</h3><p>Cheating and plagiarism in any form merit a grade of 5.0 for the requirement. Academic dishonesty is also subject to the sanctions in the UPHSD College Student Handbook.</p></div>
+    <div class="pol"><h3>Responsible use of AI</h3><p>You may use AI tools only in the ways your professor allows. Never submit AI-written work as your own, check every fact and source an AI tool gives you, and add a one-line note at the end of each task saying whether and how you used AI.</p></div>
+    <div class="pol"><h3>Classroom decorum</h3><p>Wear the prescribed uniform in virtual classes. Keep your microphone muted unless you are speaking, turn your camera on when asked, keep your phone on silent, and avoid profanity.</p></div>
+  </div>
+</div></section>
+
+<!-- ============ PORTFOLIO ============ -->
+<section id="portfolio"><div class="wrap">
+  <div class="head">
+    <h2>Digital portfolio</h2>
+    <p>Your portfolio collects all of your assessed and revised work for the term in one place. You upload it three times this semester, during each major exam week. It is individual work, like every task in this course.</p>
+  </div>
+  <div class="pols">
+    <div class="pol"><h3>1. When to upload</h3><p>Upload only during the major exam weeks:</p><ul class="pfl"><li><b>Prelim</b>, Week 6: Modules 1–5</li><li><b>Midterm</b>, Week 12: Modules 7–11</li><li><b>Final</b>, Week 18: Modules 13–17</li></ul><p>Uploads outside these weeks are not checked.</p></div>
+    <div class="pol"><h3>2. What to compile</h3><p>Before uploading, compile <b>all your assessed and revised work</b> for the term into <b>one PDF</b>, in module order:</p><ul class="pfl"><li>a cover page with your name, student number and section, and a short table of contents</li><li>for each module task, the assessed version with your score and feedback, followed by your revised version</li></ul></div>
+    <div class="pol"><h3>3. Find your own folder</h3><p>Your folder is already made for you, named with your surname, first name and middle initial, for example <code>San Pedro, Juan M.</code></p><p>Open the section folder below and go into your own folder. Use the same folder for all three uploads. Open and edit only your own folder.</p></div>
+    <div class="pol"><h3>4. Name your portfolio file</h3><p>Name each term's PDF like this, no spaces:</p><p><code>GEC4000_Portfolio_Prelim_Surname_FirstName.pdf</code><br><code>GEC4000_Portfolio_Midterm_Surname_FirstName.pdf</code><br><code>GEC4000_Portfolio_Final_Surname_FirstName.pdf</code></p><p>Upload it into your own folder. Do not replace or delete an earlier term's portfolio.</p></div>
+    <div class="pol"><h3>Upload folder</h3><p>Uploading to Google Drive needs a Google account, such as your personal Gmail.</p><a class="open" href="https://drive.google.com/drive/folders/15RNS0baqExZdfqpgokaEDEcQ9SquOfqt" target="_blank" rel="noopener">Section 6407 portfolio folder</a></div>
+  </div>
+</div></section>
+
+<!-- ============ READINGS ============ -->
+<section id="readings"><div class="wrap">
+  <div class="head">
+    <h2>Readings</h2>
+    <p>Each module lists its own references at the end. The books below are the course references from the syllabus.</p>
+  </div>
+  <div class="read">
+    <details open>
+      <summary><span>Course references <small>· 6 titles, from the syllabus</small></span></summary>
+      <ol>
+        <li>Borlongan, A. M. (2020). <i>Philippine English: Development, structure, and sociology of English in the Philippines</i>. Routledge.</li>
+        <li>Kilcrease, B. (2021). <i>Falsehood and fallacy: How to think, read, and write in the twenty-first century</i>. University of Toronto Press.</li>
+        <li>Lucas, S. E., &amp; Stob, P. (2020). <i>The art of public speaking</i> (13th ed.). McGraw Hill Education.</li>
+        <li>Siepmann, D., Gallagher, J. D., Hannay, M., &amp; Mackenzie, L. (2022). <i>Writing in English: A guide for advanced learners</i>. UTB.</li>
+        <li>Wallace, M., &amp; Wray, A. (2021). <i>Critical reading and writing for postgraduates</i> (4th ed.). SAGE.</li>
+        <li>Wallwork, A. (2024). <i>English for academic research: Writing exercises</i>. Springer.</li>
+      </ol>
+    </details>
+  </div>
+  <p class="note">For access to these books, check with the Learning Resource Center or ask your professor. For free online sources matched to the modules, see <a href="#further">Further reading</a>.</p>
+</div></section>
+
+<!-- ============ FURTHER ============ -->
+<section id="further"><div class="wrap">
+  <div class="head">
+    <h2>Further reading</h2>
+    <p>10 free online sources for personal reading, matched to the weekly modules. They are optional, but they deepen each module and will help you write stronger tasks. More will be added through the semester.</p>
+  </div>
+  <div class="rintro">
+    <div>
+      <p>Every link goes to a source you can trust: a government agency, a university, an international organization or a respected publisher. All are free to read, with no account needed.</p>
+      <p>Read the module first, then open a source to answer a question the module raised for you. Each module with sources has a <b>Further reading</b> link that jumps straight to them.</p>
+    </div>
+    <div class="check">
+      <h3>Before you trust any web source</h3>
+      <ul>
+        <li><b>Who wrote it?</b> Look for a named institution or author with real expertise.</li>
+        <li><b>When?</b> Check the date. Advice about media and technology goes out of date quickly.</li>
+        <li><b>Where's the evidence?</b> Good sources cite their own sources.</li>
+        <li><b>Why was it written?</b> Be careful with pages that are selling something.</li>
+        <li><b>AI summaries:</b> go back to the original before you use anything, and never cite an AI tool as a source.</li>
+      </ul>
+    </div>
+  </div>
+  <details class="rterm" open><summary>Prelim readings <span>Weeks 1–6</span></summary><div class="rgrid"><div class="rblock" id="r-m03"><h4><span>Module 3</span>Communication Processes, Principles, and Ethics</h4><ul class="rl"><li><a href="https://www.privacy.gov.ph/data-privacy-act/" target="_blank" rel="noopener">Data Privacy Act of 2012</a><span class="pub">National Privacy Commission</span><span class="why">The full text of RA 10173. Read the sections on consent and sensitive personal information before you share anyone’s photo, screenshot or details online.</span></li></ul></div><div class="rblock" id="r-m04"><h4><span>Module 4</span>Communication and Globalization</h4><ul class="rl"><li><a href="https://www.ted.com/talks/sherry_turkle_connected_but_alone" target="_blank" rel="noopener">Connected, but alone?</a><span class="pub">Sherry Turkle · TED</span><span class="why">The talk behind this module’s reaction paper. Note how she separates connection from conversation, then decide whether your own experience agrees.</span></li></ul></div><div class="rblock" id="r-m05"><h4><span>Module 5</span>Varieties and Registers of Spoken and Written Language</h4><ul class="rl"><li><a href="https://www.britishcouncil.org/voices-magazine/how-teach-english-lingua-franca-elf" target="_blank" rel="noopener">How to teach English as a lingua franca</a><span class="pub">British Council · Voices</span><span class="why">A short read on English used between speakers of different first languages, and why intelligibility matters more than a native-like accent.</span></li></ul></div></div></details>
+  <details class="rterm" open><summary>Midterm readings <span>Weeks 7–12</span></summary><div class="rgrid"><div class="rblock" id="r-m07"><h4><span>Module 7</span>Gender-Sensitive and Culturally Appropriate Language</h4><ul class="rl"><li><a href="https://www.un.org/en/gender-inclusive-language/guidelines.shtml" target="_blank" rel="noopener">Guidelines for gender-inclusive language in English</a><span class="pub">United Nations</span><span class="why">Practical before-and-after examples for writing about people without gender bias. Useful for your Language and Image Audit.</span></li><li><a href="https://www.ungeneva.org/en/about/accessibility/disability-inclusive-language" target="_blank" rel="noopener">Disability-inclusive language guidelines</a><span class="pub">United Nations Geneva</span><span class="why">Which terms to use and avoid when writing about persons with disabilities, with the reasons behind each.</span></li></ul></div><div class="rblock" id="r-m09"><h4><span>Module 9</span>Maxims of Communication and Communication Aids</h4><ul class="rl"><li><a href="https://mitcommlab.mit.edu/aeroastro/commkit/slide-design/" target="_blank" rel="noopener">Slide design</a><span class="pub">MIT Communication Lab</span><span class="why">Clear advice on one message per slide, visual hierarchy and readable text. It applies to infographics and posters too.</span></li><li><a href="https://webaim.org/resources/contrastchecker/" target="_blank" rel="noopener">Contrast Checker</a><span class="pub">WebAIM</span><span class="why">Paste in your text and background colors to check that your infographic is readable for everyone, including people with low vision.</span></li></ul></div></div></details>
+  <details class="rterm" open><summary>Finals readings <span>Weeks 13–18</span></summary><div class="rgrid"><div class="rblock" id="r-m13"><h4><span>Module 13</span>Communication for Work Purposes</h4><ul class="rl"><li><a href="https://owl.purdue.edu/owl/general_writing/academic_writing/email_etiquette.html" target="_blank" rel="noopener">Email etiquette</a><span class="pub">Purdue Online Writing Lab</span><span class="why">Subject lines, greetings, tone and length for professional email: the same habits that make a memo or letter work.</span></li><li><a href="https://www.osha.gov/incident-investigation" target="_blank" rel="noopener">Incident investigation</a><span class="pub">Occupational Safety and Health Administration</span><span class="why">Why incident reports focus on facts and causes rather than blame. Read it before you write any report about something that went wrong.</span></li></ul></div><div class="rblock" id="r-m14"><h4><span>Module 14</span>Professional Communication in the Creative Industries</h4><ul class="rl"><li><a href="https://writingcenter.unc.edu/tips-and-tools/grant-proposals-or-give-me-the-money/" target="_blank" rel="noopener">Grant proposals (or give me the money!)</a><span class="pub">UNC Writing Center</span><span class="why">How to persuade a funder or client in writing: state the need, the plan and the outcome clearly. The same moves work in a creative brief or project pitch.</span></li></ul></div></div></details>
+</div></section>
+
+<!-- ============ CONSULTATION ============ -->
+<section id="consultation"><div class="wrap">
+  <div class="head">
+    <h2>Consultation</h2>
+    <p>Questions about a reading, a task, or your grade are always welcome. Here is how to reach your professor.</p>
+  </div>
+  <div class="consult">
+    <div class="pol">
+      <h3>MS Teams</h3>
+      <p><b>Monday to Friday, 8:00 AM – 8:00 PM</b></p>
+      <p style="margin:0">Send a message any time within these hours. Expect a reply within 24 hours.</p>
+    </div>
+    <div class="pol">
+      <h3>On campus</h3>
+      <p><b>Wednesdays, 8:00 AM – 12:00 NN</b></p>
+      <p style="margin:0">For urgent concerns, see your professor in person during these hours.</p>
+    </div>
+    <div class="pol">
+      <h3>Email</h3>
+      <div class="mail"><span id="em">carlo.villalon@perpetualdalta.edu.ph</span><button type="button" id="copy">Copy</button></div>
+      <p style="margin:0">Write from your Perpetual email and put <b>GEC 4000</b> in the subject line.</p>
+    </div>
+  </div>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <p>Class site maintained by Carlo S. Villalona, LPT, PhD, for GEC 4000 Purposive Communication, College of Arts, Sciences and Education, UPHSD Molino Campus. It is not an official University website. Materials are for use in this class only.</p>
+  <p style="margin-top:10px">For dates and deadlines, this website takes precedence over the modules and other course files.</p>
+</div></footer>
+
+<script>
+(function(){
+  var b=document.getElementById('copy'),e=document.getElementById('em');
+  b.addEventListener('click',function(){
+    var done=function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1600)};
+    if(navigator.clipboard){navigator.clipboard.writeText(e.textContent).then(done,function(){})}
+    else{var r=document.createRange();r.selectNode(e);var s=getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand('copy');done()}catch(x){}}
+  });
+  var links=[].slice.call(document.querySelectorAll('.nav li a')),map={};
+  links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){links.forEach(function(a){a.classList.remove('on')});var a=map[x.target.id];if(a){a.classList.add('on')}}})},{rootMargin:'-45% 0px -50% 0px'});
+    Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)});
+  }
+})();
+</script>
+
+<script>
+// Open the right reading group when a module's "Further reading" link is used.
+(function(){
+  function openFor(hash){
+    if(!hash||hash.indexOf('#r-m')!==0)return;
+    var el=document.querySelector(hash); if(!el)return;
+    var d=el.closest('details'); if(d&&!d.open){d.open=true;setTimeout(function(){el.scrollIntoView()},0)}
+  }
+  document.addEventListener('click',function(e){var a=e.target.closest('a[href^="#r-m"]');if(a)openFor(a.getAttribute('href'))});
+  openFor(location.hash);
+})();
+</script>
+</body>
+</html>
